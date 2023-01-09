@@ -4,7 +4,7 @@ This wiki covers the following topics:
 
 ## Documentation
 
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-dictionaries.png" alt="Dictionaries tab of ZipChord" />
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-dictionaries.png" width="300" alt="Dictionaries tab of ZipChord" />
 
 The documentation and help for ZipChord covers the following topics:
    * [[Installation]]
