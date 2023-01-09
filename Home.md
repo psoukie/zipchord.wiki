@@ -14,9 +14,9 @@ The documentation and help for ZipChord covers the following topics:
 ## Other resources
 
 There are addition resources that you can find under [[Discussions|https://github.com/psoukie/zipchord/discussions]] categories.
-* [[Tips and tricks|https://github.com/psoukie/zipchord/discussions/categories/show-and-tell]]
+* [[Tips and tricks|https://github.com/psoukie/zipchord/discussions/categories/tips-and-tricks]]
 * [[FAQ|https://github.com/psoukie/zipchord/discussions/categories/q-a]]
 
 ## Contribute
 
-If you would like to contribute to this wiki or this project, please feel free to post in the discussion [Help Wanted](https://github.com/psoukie/zipchord/discussions/107).
+If you would like to contribute to this wiki or this project, please feel free to post in the discussion [[Help Wanted|https://github.com/psoukie/zipchord/discussions/107]].
