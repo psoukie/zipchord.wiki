@@ -1,4 +1,6 @@
-ZipChord is a customizable hybrid keyboard input method that augments regular typing with chords and shorthands. This wiki covers the following topics:
+ZipChord is a customizable hybrid keyboard input method that augments regular typing with chords and shorthands.
+
+This wiki covers the following topics:
 
 ## Documentation
 
