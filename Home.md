@@ -6,7 +6,7 @@ This wiki covers the following topics:
 
 The documentation and help for ZipChord covers the following topics:
    * [[Installation]]
-   * [[Typing with ZipChord]]
+   * [[How to use ZipChord]]
    * [[Menu options]]
    * [[Shortcut dictionaries]]
    * [[Keyboard and language settings]]
