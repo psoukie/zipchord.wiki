@@ -1,7 +1,5 @@
 ZipChord is a customizable hybrid keyboard input method that augments regular typing with chords and shorthands.
 
-This wiki covers the following topics:
-
 ## Documentation
 
 <img align="right" src="/psoukie/zipchord/wiki/images/zipchord-dictionaries.png" width="300" alt="Dictionaries tab of ZipChord" />
