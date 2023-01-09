@@ -19,4 +19,4 @@ There are addition resources that you can find under [[Discussions|https://githu
 
 ## Contribute
 
-If you would like to contribute to this wiki or this project, please post in the Discussions.
+If you would like to contribute to this wiki or this project, please feel free to post in the discussion [Help Wanted](https://github.com/psoukie/zipchord/discussions/107).
