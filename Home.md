@@ -2,7 +2,7 @@ ZipChord is a customizable hybrid keyboard input method that augments regular ty
 
 ## Documentation
 
-The [[documentation]] and help pages for ZipChord including the following topics:
+The documentation and help for ZipChord covers the following topics:
    * [[Installation]]
    * [[Typing with ZipChord]]
    * [[Menu options]]
