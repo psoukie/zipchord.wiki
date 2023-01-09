@@ -13,7 +13,7 @@ The dictionary tab shows the current keyboard and language settings and the curr
 You can download a dictionary from the [dictionaries folder](https://github.com/psoukie/zipchord/tree/main/dictionaries) to use as a starting point. 
 
 **Notes:**
-* See [[Shortcut dictionaries]] for more details about the chord and shorthand dictionary files and advanced features.
+* See [[Shortcut dictionaries]] for more details about the format of chord and shorthand dictionary files and advanced features.
 * When you add chords by selecting text and pressing and holding Ctrl-C, the new chord is added automatically, and you do not need to open the menu to edit or reload the dictionary.  
 
 ## Detection
