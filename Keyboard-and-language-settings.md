@@ -1,6 +1,8 @@
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-keyboard-and-language.png" alt="Keyboard and language settings in ZipChord" />
+
 A separate dialog allows you to create or modify the keyboard and language settings.
 
-**Locale name**: Name the keyboard and lanugage setting which is currently shown. (The name does not influence the functionality.)
+**Locale name**: Name the keyboard and language setting which is currently shown. (The name does not influence the functionality.)
 
 You can use the **Rename** button to rename the selected setting, delete it using the **Delete** button, or use the **New** button to create a new locale setting.
 
