@@ -1,8 +1,8 @@
 ZipChord is a customizable hybrid keyboard input method that augments regular typing with chords and shorthands.
 
-This wiki covers the following topics:
-
 ## Documentation
+
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-dictionaries.png" width="300" alt="Dictionaries tab of ZipChord" />
 
 The documentation and help for ZipChord covers the following topics:
    * [[Installation]]
@@ -14,9 +14,9 @@ The documentation and help for ZipChord covers the following topics:
 ## Other resources
 
 There are addition resources that you can find under [[Discussions|https://github.com/psoukie/zipchord/discussions]] categories.
-* [[Tips and tricks|https://github.com/psoukie/zipchord/discussions/categories/show-and-tell]]
+* [[Tips and tricks|https://github.com/psoukie/zipchord/discussions/categories/tips-and-tricks]]
 * [[FAQ|https://github.com/psoukie/zipchord/discussions/categories/q-a]]
 
 ## Contribute
 
-If you would like to contribute to this wiki or this project, please post in the Discussions.
+If you would like to contribute to this wiki or this project, please feel free to post in the discussion [[Help Wanted|https://github.com/psoukie/zipchord/discussions/107]].

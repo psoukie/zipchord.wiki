@@ -6,14 +6,14 @@ To open the menu, click the _ZipChord_ icon in the Windows tray or press and hol
 
 The dictionary tab shows the current keyboard and language settings and the currently loaded chord dictionary.
 
-**Keyboard and language** section allows you to select and modify settings for different keyboard layouts and languages. You can modify or define new keyboard and language setting by clicking the **Customize** button. See [below for details](#keyboard-and-language-settings).
+**Keyboard and language** section allows you to select and modify settings for different keyboard layouts and languages. You can modify or define new keyboard and language setting by clicking the **Customize** button. See [[Keyboard and language settings]] for details.
 
 **Chord dictionary** section shows the currently used dictionary and the number of chords that are available. It allows you to select a different dictionary file using the **Open** button, edit its chords directly in default text editor (**Edit**), and reload a dictionary when you make changes to the chord file directly in an editor (**Reload**).
 
-You can download a dictionary from the [dictionaries](https://github.com/psoukie/zipchord/tree/main/dictionaries) folder to use as a starting point. 
+You can download a dictionary from the [dictionaries folder](https://github.com/psoukie/zipchord/tree/main/dictionaries) to use as a starting point. 
 
 **Notes:**
-* See [below](#chord-dictionary) for more details about the chord dictionary file and advanced features.
+* See [[Shortcut dictionaries]] for more details about the format of chord and shorthand dictionary files and advanced features.
 * When you add chords by selecting text and pressing and holding Ctrl-C, the new chord is added automatically, and you do not need to open the menu to edit or reload the dictionary.  
 
 ## Detection
@@ -24,7 +24,7 @@ This tab allows you to adjust the sensitivity and rules for the chord recognitio
 
 **Detection delay:** Depending on your regular typing, you might be holding two or more keys pressed at the same time for longer than the threshold that triggers the chord recognition. This can result in some intended key presses in your regular typing being misinterpreted as chords. In that case, you can increase the number of milliseconds under detection delay.
 
-**Restrict chords while typing:** When this option is on, the keyboard is restricted to normal typing and ignores chords, unless the chord is preceded by a space, another chord, permitted punctuation or by moving the cursor. Note that chords defined as suffixes (see below under [Special Characters](#special-characters)) will still be recognized in this mode.
+**Restrict chords while typing:** When this option is on, the keyboard is restricted to normal typing and ignores chords, unless the chord is preceded by a space, another chord, permitted punctuation or by moving the cursor. Note that chords defined as suffixes (see the section [[Special characters|Shortcut-dictionaries#special-characters]]) will still be recognized in this mode.
 
 **Allow Shift in chords:** When this option is not checked, Shift key behaves normally (when pressed together with a defined chord, it capitalizes the word). By checking this box, this standard functionality is replaced with the ability to define chords that use Shift as a key in the chord. (It makes Shift work like other standard keys and space bar. Use `+` to represent Shift in chords.)
 
