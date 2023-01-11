@@ -1,10 +1,6 @@
 ## Typing with ZipChord shortcuts
 
-![Test](https://raw.githubusercontent.com/wiki/psoukie/zipchord/images/zipchord-demo-border.gif)
-
-![Test](https://raw.githubusercontent.com/wiki/psoukie/zipchord/images/zipchord-demo.gif)
-
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-demo.gif" alt="Example of inputting text using ZipChord" />
+<img align="right" src="https://raw.githubusercontent.com/wiki/psoukie/zipchord/images/zipchord-demo-border.gif" width="500" alt="Example of inputting text using ZipChord" />
 
 Type normally using individual keystrokes in combination with predefined chords and shorthands.
 
