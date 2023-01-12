@@ -1,10 +1,10 @@
 ZipChord is a customizable hybrid keyboard input method that augments regular typing with chords and shorthands.
 
-## Features
+## [[Features]]
 
 Check out a list of ZipChord's main [[features]].
 
-## Privacy
+## [[Privacy]]
 
 ZipChord maintains your [[privacy]] and does not store, send or receive any data.
 
