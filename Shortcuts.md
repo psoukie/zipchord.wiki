@@ -7,6 +7,8 @@ Here's an example:
 wo	without
 ```
 
+Shortcuts can be added either on-the-fly as you are typing using the built-in [[Add Shortcut|How-to-use-ZipChord#defining-new-shortcuts]] feature, or by editing the [[shortcut dictionaries]].
+
 This is how we describe that the keys **W** and **O** (the "shortcut") should be replaced with the expanded text "without".
 
 > ### Advanced Note
