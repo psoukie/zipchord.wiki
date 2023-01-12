@@ -1,4 +1,4 @@
-ZipChord uses separate text files with dictionaries of [[chords|shortcuts#chords]] or [[shorthands||shortcuts#shorthands]] and their corresponding full expanded words. ZipChord will remember the last used dictionary. (Note: When you run ZipChord for the first time or the dictionary isn't available, it will either open a chord*.txt file in its working folder or create a new chord.txt.)
+ZipChord uses separate text files with dictionaries of [[chords|shortcuts#chords]] or [[shorthands|shortcuts#shorthands]] and their corresponding full expanded words. ZipChord will remember the last used dictionary. (Note: When you run ZipChord for the first time or the dictionary isn't available, it will either open a chord*.txt file in its working folder or create a new chord.txt.)
 
 Chord dictionaries are text files which define each chord on a separate line. Each entry is defined as follows:
 
