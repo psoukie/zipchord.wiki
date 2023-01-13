@@ -2,9 +2,9 @@
 
 ### Overview
 
-#### [[Features]]
-#### [[Privacy]]
-#### [[Installation]]
+* [[Features]]
+* [[Privacy]]
+* [[Installation]]
 
 ### [[How to use ZipChord]]
 
