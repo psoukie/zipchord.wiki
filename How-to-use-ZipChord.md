@@ -28,7 +28,7 @@ To define the shortcut, type the individual keys (without Shift) into the Chord 
 
 > ### Tips
 > * You can open the Add Shortcut window without any text selected and fill out the expanded text yourself.
-> * See [[Add Shortcut Window]] for more details and additional tips about adding shortcuts. 
+> * See [[Add Shortcut window]] for more details and additional tips about adding shortcuts. 
 
 ## Summary
 
