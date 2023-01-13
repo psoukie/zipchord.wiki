@@ -21,3 +21,5 @@
 * [[Tray icon menu]]
 
 ### [[Shortcut dictionaries]]
+
+<br>
