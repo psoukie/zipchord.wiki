@@ -7,6 +7,7 @@ The "Add Shortcut" window can be opened in two ways:
 If some text was selected when you open the Add Shortcut window, the selected text (without any surrounding spaces) will be entered into the "Expanded text" box. And if there are any predefined shortcuts for this text in the open dictionaries, they will be shown in the Chord and/or Shorthand text box below.
 
 > **Note**
+>
 > Currently, it is not possible to change existing shortcuts from this dialog.
 
 ## Creating a New Shortcut
