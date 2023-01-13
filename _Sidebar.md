@@ -8,7 +8,7 @@
 
 ### [[How to use ZipChord]]
 
-### Documentation
+### User Interface
 
 * [[Main ZipChord window|Menu options]]
     * [[Dictionaries|Menu options#dictionaries]]
