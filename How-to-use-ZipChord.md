@@ -18,7 +18,7 @@ You can also look through the [[dictionaries|shortcut-dictionaries]] to get a se
 
 You can also turn the chord and shorthand recognition on and off on the [[main tab|menu-options#dictionaries]].
 
-## Defining New Shortcuts
+## Adding New Shortcuts
 
 <img align="right" src="/psoukie/zipchord/wiki/images/zipchord-add-shortcut.png" alt="ZipChord's Add Shortcut window" />
 
