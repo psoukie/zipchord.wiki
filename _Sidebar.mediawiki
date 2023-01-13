@@ -1,4 +1,4 @@
-# [[Home]]
+## [[Home]]
 
 * [[Features]]
 * [[Privacy]]
@@ -6,7 +6,7 @@
 * [[Installation]]
 * [[How to use ZipChord]]
 
-# [[Menu options]]
+## [[Menu options]]
 
 * [[Dictionaries|Menu options#dictionaries]]
 * [[Keyboard and language settings]]
