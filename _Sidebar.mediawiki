@@ -6,9 +6,9 @@
 * [[How to use ZipChord]]
 * [[Menu options]]
 
-   * [[Dictionaries|Menu options#dictionaries]]
+    [[Dictionaries|Menu options#dictionaries]]
 
-   * [[Keyboard and language settings]]
+    [[Keyboard and language settings]]
 
    * [[Detection|Menu options#detection]]
 
