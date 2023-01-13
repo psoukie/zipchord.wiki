@@ -32,7 +32,7 @@ While it is possible to extend or [[build your chord dictionary|building-diction
 
 ## Shorthands
 
-A shorthand is a sequence of keys which gets replaced with its expanded text when the keys are typed in the same order as a separate word (this means starting and -- depending on the settings -- also ending with a space or punctuation).
+A shorthand is a sequence of keys which gets replaced with its expanded text when the keys are typed in the same order as a separate word (this means starting and -- [[depending on the settings|menu-options#detection]] -- also ending with a space or punctuation).
 
 Even though a shorthand is a bit less effective than a chord, the fact that all keys don't need to be pressed simultaneously and different combinations of the same keys are unique makes shorthands more flexible. 
 

@@ -1,4 +1,4 @@
-ZipChord uses separate text files with dictionaries of [[chords|shortcuts#chords]] or [[shorthands|shortcuts#shorthands]] and their corresponding full expanded words. ZipChord will remember the last used dictionary. (Note: When you run ZipChord for the first time or the dictionary isn't available, it will either open a chord*.txt file in its working folder or create a new chord.txt.)
+ZipChord uses separate text files with dictionaries of entries for [[chords|shortcuts#chords]] or [[shorthands|shortcuts#shorthands]] and their corresponding full expanded words. ZipChord remembers and reopens the last used dictionaries. (Note: When you run ZipChord for the first time or the dictionary isn't available, it will either open a chord*.txt file in its working folder or create a new chord.txt.)
 
 Chord dictionaries are text files which define each chord on a separate line. Each entry is defined as follows:
 
@@ -38,7 +38,7 @@ The words entered using a chord can include the following special features:
 
 Note that chord detection works for suffixes and all chords will also be detected when they follow a chorded prefix even when the '_Restrict chords while typing_' is enabled.
 
-### Special Keys in Extended Text
+### Special Keys in Expanded Text
 
 Non-alphanumeric keys can be entered using expressions in curly braces: {Left}, {Right}, {Up}, {Down} to move the cursor, or {Tab}, {Backspace} and {Enter} can all be used. When using these control keys (detected by the presence of the character "{"), the expression in the expanded text is interpreted based on AutoHotkey's naming for modifiers and special keys.
 
@@ -47,3 +47,5 @@ See also: [[Special keys in shorthands]]
 ### Combos
 
 You can combine these features for example to create a suffix that also deletes the last letter of the previous word. (In English, this can be useful to modify verbs where you need to drop the last -e. So to write the word "having" using chords, you can use a chord for "have" and then a chord for "ing" that would be expanded to `~{Backspace}ing` -- so it acts as a suffix which removes the last character.)
+
+See also: [[Building Dictionaries]]

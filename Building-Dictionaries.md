@@ -5,3 +5,5 @@ TBD Accommodating the requirements and desirable traits:
 ### Practical
 
 ### Consistent
+
+See also: [[Shortcut Dictionaries]]

@@ -1,4 +1,4 @@
-_This is an advanced topic_
+> _This is an advanced topic_
 
 It is possible to define special keys (non-alphanumeric keys) to be detected and used in chords using a special notation that is used in the [[Keyboard and Language Settings]] under "All keys".
 

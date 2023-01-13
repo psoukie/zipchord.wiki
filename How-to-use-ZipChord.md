@@ -1,25 +1,37 @@
-## Typing with ZipChord shortcuts
+## Typing with ZipChord Shortcuts
 
 <img align="right" src="https://raw.githubusercontent.com/wiki/psoukie/zipchord/images/zipchord-demo-border.gif" width="500" alt="Example of inputting text using ZipChord" />
 
-Type normally using individual keystrokes in combination with predefined chords and shorthands.
+With ZipChord, you can type normally using individual keystrokes as usual and combine them with defined shortcuts. ZipChord uses two types of shortcuts: chords and shorthands. You can see both of them in action below.
 
-TBD: Explanation of the example shown
+## Demo
 
-### Chords
+In the example on the right, you see several features of ZipChord in action. (Note that the window at the top was added to illustrate which keys are being pressed, and is not part of ZipChords normal interface.)
 
-Chords are several keys pressed at the same time which type out whole words (or prefixes and suffixes). ZipChord uses smart spaces and capitalization to add (or remove) spaces as needed to separate words, whether they were typed using individual strokes or chords, and to capitalize words.
+1. Two or more keys pressed at the same time form a [[chord|shortcuts#chords]]. ZipChord will replace the chord with its corresponding expanded text. You can see this in action in the words "can," "some," "of," and "most" here. 
+2. Finally, [[shorthands|shortcuts#shorthands]] such as "qckl" and "frqntl" are typed normally and ZipChord uses a pre-defined dictionary to expand them.
+3. When you type out a word normally that could also be entered using a shortcut, ZipChord can show you a [[hint|hints]]. (In this example, it appears in the on-screen display in green.) The frequency and appearance of hints can be customized on the [[Hints tab|menu-options#hints]].
 
-To use the chord, press the keys that make up the chord simultaneously and release them. You can configure the sensitivity of chord recognition and also the automatic behavior for spaces and capitalization.
+To make the experience better, ZipChord uses smart spaces to add (or dynamically remove) smart spaces around punctuation and between words -- whether they were typed normally or using chords -- and to capitalize words. (The exact behavior can be customized on the [[Output tab|menu-options#output]].
 
-### Shorthands
+You can also look through the [[dictionaries|shortcut-dictionaries]] to get a sense of how the default dictionaries work.
 
-TBD.
+You can also turn the chord and shorthand recognition on and off on the [[main tab|menu-options#dictionaries]].
 
-### Defining new shortcuts
+### Defining New Shortcuts
 
 <img align="right" src="/psoukie/zipchord/wiki/images/zipchord-add-shortcut.png" alt="ZipChord's Add Shortcut window" />
 
-To define a new chord, select the word or text you want to automate as a chord and **press and hold Ctrl-C** until a dialog box appears. Next, type the individual keys (without pressing Shift or other modifier keys) and click OK.
+To create a new shortcut, you can select the word or text you want to define a shortcut for and press and hold **Ctrl+C** until the "[[Add Shortcut|add-shortcut-window]]" dialog appears. (This also lets you see any existing shortcuts for this word.)
 
-Note that if the selected text is already defined in the chord dictionary, holding Ctrl-C will remind you of its chord.
+To define the shortcut, type the individual keys (without Shift) into the Chord or Shorthand text box and click the corresponding **Save** button or press Enter. Your new shortcut will be ready to use straight away.
+
+> ### Tips
+> * You can open the Add Shortcut window without any text selected and fill out the expanded text yourself.
+> * See [[Add Shortcut Window]] for more details and additional tips about adding shortcuts. 
+
+## Summary
+
+* [[Chords|shortcuts#chords]] are several keys pressed at the same time which type out whole words (or [[prefixes and suffixes|shortcut-dictionaries#affixes]]). To use the chord, press the keys that make up the chord at the same time and release them. You can configure the [[sensitivity|menu-options#detection]] of chord recognition and also the automatic behavior for [[spaces and capitalization|menu-options#output]].
+
+* [[Shorthands|shortcuts#shorthands]] are entered normally like standalone words, and when you complete the shorthand by pressing a space or punctuation, it gets expanded to its full word.
