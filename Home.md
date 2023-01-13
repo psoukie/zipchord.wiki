@@ -16,6 +16,8 @@ The documentation and help for ZipChord covers the following topics:
    * [[Installation]]
    * [[How to use ZipChord]]
    * [[Menu options]]
+   * [[Add Shortcut window]]
+   * [[Tray icon menu]]
    * [[Shortcut dictionaries]]
    * [[Keyboard and language settings]]
 
