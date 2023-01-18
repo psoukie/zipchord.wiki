@@ -27,7 +27,7 @@ Spacebar can be included in chords (simply type a space in the chord, e.g. "` w`
 
 ### Shift
 
-The Shift key can be optionally used as part of chords. If this feature is enabled ("Allow Shift in chords" on the [["Chord detection"|menu-options#detection]] tab), use the character `+` (plus) to represent the Shift key when defining chords within the app, or directly in the dictionary file.
+The Shift key can be optionally used as part of chords. If this feature is enabled ("Allow Shift in chords" on the [["Detection"|main-window#detection]] tab), use the character `+` (plus) to represent the Shift key when defining chords within the app, or directly in the dictionary file.
 
 ### Affixes
 
