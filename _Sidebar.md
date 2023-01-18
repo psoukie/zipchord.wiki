@@ -11,12 +11,12 @@
 
 ### User Interface Reference
 
-* [[Main ZipChord window|Main Window Reference]]
-    * [[Dictionaries|Main Window Reference#dictionaries]]
-    * [[Detection|Main Window Reference#detection]]
-    * [[Hints|Main Window Reference#hints]]
-    * [[Output|Main Window Reference#output]]
-    * [[About|Main Window Reference#about]]
+* [[Main ZipChord window|Main Window]]
+    * [[Dictionaries|Main Window#dictionaries]]
+    * [[Detection|Main-Window#detection]]
+    * [[Hints|Main Window#hints]]
+    * [[Output|Main Window#output]]
+    * [[About|Main Window#about]]
 * [[Add Shortcut window]]
 * [[Tray icon menu]]
 * [[Keyboard and language settings]]
