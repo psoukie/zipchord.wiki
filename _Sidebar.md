@@ -21,6 +21,10 @@
 * [[Tray icon menu]]
 * [[Keyboard and language settings]]
 
-### [[Shortcut dictionaries]]
+### Shortcuts
 
+* [[Shortcuts]]
+    * [[Chords|shortcuts#chords]]
+    * [[Shorthands|shortcuts#shorthands]]
+* [[Shortcut dictionaries]]
 <br>
