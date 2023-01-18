@@ -21,7 +21,7 @@ The documentation and help for ZipChord covers the following topics:
    * [[Shortcut dictionaries]]
    * [[Keyboard and language settings]]
 
-## Other resources
+## Other Resources
 
 There are addition resources that you can find under [[Discussions|https://github.com/psoukie/zipchord/discussions]] categories.
 * [[Tips and tricks|https://github.com/psoukie/zipchord/discussions/categories/tips-and-tricks]]
