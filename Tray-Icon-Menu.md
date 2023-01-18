@@ -6,3 +6,6 @@ When you right click the ZipChord icon in Windows tray, it gives you access to t
 
 * Exit ZipChord completely by clicking "Quit".
 
+### Read Next
+
+[[Keyboard and language settings]]
