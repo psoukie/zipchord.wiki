@@ -40,4 +40,4 @@ To define the shortcut, type the individual keys (without Shift) into the Chord 
 
 ### Read Next
 
-Reference for [[main ZipChord window]]
+Reference for [[main ZipChord window|Main Window]]
