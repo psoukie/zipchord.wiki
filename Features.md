@@ -6,3 +6,6 @@ ZipChord's features are centered around making your typing faster and more comfo
 - Real-time [[hints]] about available shortcuts in on-screen display or tooltips
 - Automated [[capitalization and smart spaces|Menu-options#output]] around chords and punctuation
 - Configurable [[keyboard and language settings]]
+
+### Read Next
+[[Privacy]]
