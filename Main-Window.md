@@ -1,16 +1,27 @@
 To open the menu, click the _ZipChord_ icon in the Windows tray or press and hold **Ctrl-Shift-C** until the menu appears.
 
+> **Note:** Except for opening and reloading the dictionaries, the changes you make on the tabs of this window do not take effect until you click the **Apply** or **OK** button.
+
 ## Dictionaries
 
 <img align="right" src="/psoukie/zipchord/wiki/images/zipchord-dictionaries.png" alt="Dictionaries tab of ZipChord" />
 
-The dictionary tab shows the current keyboard and language settings and the currently loaded chord dictionary.
+The dictionary tab lets you see and change the current keyboard and language settings and chord and shorthand dictionaries. It also lets you individually enable and disable the use of chords and shorthands.
 
-**Keyboard and language** section allows you to select and modify settings for different keyboard layouts and languages. You can modify or define new keyboard and language setting by clicking the **Customize** button. See [[Keyboard and language settings]] for details.
+### Keyboard and language
+The "Keyboard and language" section allows you to select and modify settings for different keyboard layouts and languages. Select a predefined setting from the drop down list, or click the **Customize** button to modify the keyboard and language setting or create a new one.
 
-**Chord dictionary** section shows the currently used dictionary and the number of chords that are available. It allows you to select a different dictionary file using the **Open** button, edit its chords directly in default text editor (**Edit**), and reload a dictionary when you make changes to the chord file directly in an editor (**Reload**).
+See [[Keyboard and language settings]] for details.
 
-You can download a dictionary from the [dictionaries folder](https://github.com/psoukie/zipchord/tree/main/dictionaries) to use as a starting point. 
+### Chord dictionary
+The "Chord dictionary" section shows the currently used dictionary and the number of [[chords|shortcuts#chords]] that it contains. It allows you to select a different dictionary file using the **Open** button, edit its chords directly in default text editor (**Edit** button), and reload a dictionary when you make changes to the chord file directly in an external editor (**Reload** button).
+
+Uncheck the box **Use chords** if you do not want the chords to be detected while you type.
+
+### Shorthand dictionary
+The "Shorthand dictionary" section functions identically to there "Chord dictionary" described above but controls the [[shorthands|shortcuts#shorthands]]. You can use the **Open** button to select another dictionary, edit the dictionary (**Edit**), and reload it when you make changes directly in an external editor (**Reload**).
+
+Uncheck the box **Use shorthands** to disable the shorthands while you type.
 
 > **Notes**
 > * See [[Shortcut dictionaries]] for more details about the format of chord and shorthand dictionary files and advanced features.
