@@ -59,3 +59,7 @@ This tab allows you to change the typing and chord behavior to adjust how spaces
 The About tab shows you the information about the current version with links to this documentation and latest releases. There is also a checkbox for debugging that can help when submitting bug reports:  
 
 **Log this session (debugging):** When enabled, ZipChord will start store debugging information after you click **OK**. Type the input that exhibits a problem. When you reopen the ZipChord menu, the debugging will stops, and the text file with the debugging info will open.
+
+### Read Next
+
+[[Add Shortcut window]]
