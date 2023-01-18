@@ -38,4 +38,6 @@ Even though a shorthand is a bit less effective than a chord, the fact that all 
 
 ZipChord comes with a dictionary of predefined shorthands based on a list of 5,000 most common English words.
 
-See also:  [[How to use ZipChord]]
+### Read Next
+
+[[Shortcut Dictionaries]]
