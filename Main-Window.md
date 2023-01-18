@@ -19,13 +19,14 @@ The "Chord dictionary" section shows the currently used dictionary and the numbe
 Uncheck the box **Use chords** if you do not want the chords to be detected while you type.
 
 ### Shorthand dictionary
-The "Shorthand dictionary" section functions identically to there "Chord dictionary" described above but controls the [[shorthands|shortcuts#shorthands]]. You can use the **Open** button to select another dictionary, edit the dictionary (**Edit**), and reload it when you make changes directly in an external editor (**Reload**).
+The "Shorthand dictionary" section functions identically to the "Chord dictionary" described above but controls the [[shorthands|shortcuts#shorthands]]. You can use the **Open** button to select another dictionary, edit the dictionary (**Edit**), and reload it when you make changes directly in an external editor (**Reload**).
 
 Uncheck the box **Use shorthands** to disable the shorthands while you type.
 
 > **Notes**
 > * See [[Shortcut dictionaries]] for more details about the format of chord and shorthand dictionary files and advanced features.
-> * When you add chords by selecting text and pressing and holding Ctrl-C, the new chord is added automatically, and you do not need to open the menu to edit or reload the dictionary.  
+> * When you add shortcuts by holding Ctrl-C or using the [[Add Shortcut|Add Shortcut window]] command from the [[tray icon menu]], the new shortcut is added directly into the relevant dictionary, and you do not need to open the menu to edit or reload it.
+> * Even though the interface for chords and shorthands is identical, their dictionaries are not interchangeable because the same key cannot be used more than once in a chord.
 
 ## Detection
 
