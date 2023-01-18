@@ -8,7 +8,7 @@ Check out a list of ZipChord's main [[features]].
 
 ZipChord maintains your [[privacy]] and does not store, send or receive any data.
 
-## Documentation
+## User Interface Reference
 
 <img align="right" src="/psoukie/zipchord/wiki/images/zipchord-dictionaries.png" width="320" alt="Dictionaries tab of ZipChord" />
 
