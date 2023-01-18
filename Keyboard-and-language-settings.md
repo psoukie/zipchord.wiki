@@ -24,4 +24,4 @@ The "Locale settings" section on the right side of this window shows the detaile
 
 ### Read Next
 
-[[Shortcut Dictionaries]]
+[[Shortcuts]]
