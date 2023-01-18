@@ -35,3 +35,9 @@ To define the shortcut, type the individual keys (without Shift) into the Chord 
 * [[Chords|shortcuts#chords]] are several keys pressed at the same time which type out whole words (or [[prefixes and suffixes|shortcut-dictionaries#affixes]]). To use the chord, press the keys that make up the chord at the same time and release them. You can configure the [[sensitivity|menu-options#detection]] of chord recognition and also the automatic behavior for [[spaces and capitalization|menu-options#output]].
 
 * [[Shorthands|shortcuts#shorthands]] are entered normally like standalone words, and when you complete the shorthand by pressing a space or punctuation, it gets expanded to its full word.
+
+* Press and hold **Ctrl+C** to define new chords and shorthands. You can first select the word(s) you want the shortcut to expand to.
+
+### Read Next
+
+[[Main Window Reference]]
