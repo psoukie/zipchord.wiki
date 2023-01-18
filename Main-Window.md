@@ -111,16 +111,16 @@ The **Smart spaces** section allows you to let ZipChord automatically apply and 
 
 **Auto-capitalization** offers three options:
 - **Off:** Automatic capitalization is not used. (To manually capitalize a chorded word, press Shift in parallel with the chord entry.)
-- **For shortcuts:** Text is automatically capitalized only for words entered using chords.
+- **For shortcuts:** Text is automatically capitalized only for words entered using chords and shorthands.
 - **For all input:** All text is automatically capitalized even for regular typing.
 
-**Output delay:** In some situations, the window you are typing in might be outputting the chords with some distortions (where keystrokes are replaced incorrectly). In that case, you can try setting the Output delay to 50ms, which can solve the issue.
+### Output delay
+
+In some situations, the window you are typing in might be outputting the chords with some distortions (where keystrokes are replaced incorrectly). In that case, you can try setting the **Output delay (ms)** to about 50 milliseconds, which can solve the issue.
 
 ## About
 
-The About tab shows you the information about the current version with links to this documentation and latest releases. There is also a checkbox for debugging that can help when submitting bug reports:  
-
-**Log this session (debugging):** When enabled, ZipChord will start store debugging information after you click **OK**. Type the input that exhibits a problem. When you reopen the ZipChord menu, the debugging will stops, and the text file with the debugging info will open.
+The **About** tab shows you the version and license information about ZipChord with links to this documentation and latest releases. 
 
 ### Read Next
 
