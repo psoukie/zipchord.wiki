@@ -53,13 +53,35 @@ When the **Allow Shift in chords** option is _not_ checked, the Shift key behave
 
 ### Delete mistyped chords
 
-The **Delete mistyped chords** option allows you to automatically remove unrecognized chords. If you are encountering situations where your intended key presses are being deleted, either do not use this option or increase the number of milliseconds under "[[Detection delay|main-window#Detection-delay]]". 
+The **Delete mistyped chords** option allows you to automatically remove unrecognized chords. If you are encountering situations where your intended key presses are being deleted, either do not use this option or increase the number of milliseconds under [[Detection delay|main-window#Detection-delay]].
 
 ## Hints
 
-TBD
-
 <img align="right" src="/psoukie/zipchord/wiki/images/zipchord-hints.png" alt="Hints tab" />
+
+The **Hints** tab allows you to tailor if, how and how frequently you want to be reminded of the shortcuts available in your dictionaries. It has the following options:
+
+### Show hints for shortcuts in dictionaries
+
+### Hint location
+
+* On-screen Display
+* Tooltips
+
+### Hints frequency
+
+* Always
+* Normal
+* Relaxed
+
+### Hint customization
+
+Additional **Hint customization** options appear when you click the **Adjust** button:
+
+* **Horizontal offset (px)**
+* **Vertical offset (px)**
+* **OSD font size (pt)**
+* **OSD color (hex code)**
 
 ## Output
 
