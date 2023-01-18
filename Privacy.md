@@ -7,6 +7,6 @@ To ensure you can trust this program, ZipChord adheres to several principles:
 * As soon as the current word or chord is completed, ZipChord removes the information even from its working memory. 
 * Finally, ZipChord is free software, so it is easy for anyone to verify these facts by searching its source code.
 
-### Notes
-1. Bad actors can create malicious programs in AutoHotkey (just like in any other language), AutoHotkey itself is completely safe.
-2. There are links available to new releases and documentation. This means there is no automated update notification available.
+> **Notes**
+> 1. Bad actors can create malicious programs in AutoHotkey (just like in any other language), but AutoHotkey itself is completely safe.
+> 2. There are links available to new releases and documentation. This means there is no automated update notification available.

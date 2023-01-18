@@ -18,7 +18,7 @@ You can also look through the [[dictionaries|shortcut-dictionaries]] to get a se
 
 You can also turn the chord and shorthand recognition on and off on the [[main tab|menu-options#dictionaries]].
 
-### Defining New Shortcuts
+## Adding New Shortcuts
 
 <img align="right" src="/psoukie/zipchord/wiki/images/zipchord-add-shortcut.png" alt="ZipChord's Add Shortcut window" />
 
@@ -26,9 +26,9 @@ To create a new shortcut, you can select the word or text you want to define a s
 
 To define the shortcut, type the individual keys (without Shift) into the Chord or Shorthand text box and click the corresponding **Save** button or press Enter. Your new shortcut will be ready to use straight away.
 
-> ### Tips
+> **Tips**
 > * You can open the Add Shortcut window without any text selected and fill out the expanded text yourself.
-> * See [[Add Shortcut Window]] for more details and additional tips about adding shortcuts. 
+> * See [[Add Shortcut window]] for more details and additional tips about adding shortcuts. 
 
 ## Summary
 

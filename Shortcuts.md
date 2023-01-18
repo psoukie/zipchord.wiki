@@ -37,3 +37,5 @@ A shorthand is a sequence of keys which gets replaced with its expanded text whe
 Even though a shorthand is a bit less effective than a chord, the fact that all keys don't need to be pressed simultaneously and different combinations of the same keys are unique makes shorthands more flexible. 
 
 ZipChord comes with a dictionary of predefined shorthands based on a list of 5,000 most common English words.
+
+See also:  [[How to use ZipChord]]
