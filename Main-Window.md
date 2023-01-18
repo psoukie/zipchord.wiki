@@ -59,29 +59,36 @@ The **Delete mistyped chords** option allows you to automatically remove unrecog
 
 <img align="right" src="/psoukie/zipchord/wiki/images/zipchord-hints.png" alt="Hints tab" />
 
-The **Hints** tab allows you to tailor if, how and how frequently you want to be reminded of the shortcuts available in your dictionaries. It has the following options:
+The **Hints** tab allows you to tailor if, how and how frequently you want to be reminded of the shortcuts available in your dictionaries. Hints appear when you type a word normally which has a chord or shorthand associated with it. When you type normally (without chords and shorthands), the hints will (depending on the setting) appear gradually less often to get out of the way.
+
+This tab has the following options:
 
 ### Show hints for shortcuts in dictionaries
 
+This checkbox controls whether hints will be shown. Note that when this box is checked, hints will be shown only for the dictionaries that are enabled on the [[Dictionaries tab|main window#dictionaries]].
+
 ### Hint location
 
-* On-screen Display
-* Tooltips
+The hints will appear either on a semi-transparent **On-screen display** or as **Tooltips** near the caret (cursor) based on what you select in the **Hint location** drop-down list.
 
 ### Hints frequency
 
-* Always
-* Normal
-* Relaxed
+The **Hints frequency** drop-down list lets you select how often you want to see the hints for the words you typed regularly that have a shortcut:
+* **Always**: ZipChord will always show a hint if it detects you typed a word that has a shortcut in an enabled dictionary.
+* **Normal**: The delay between hints gets progressively longer with each displayed hint. When you use a shortcut, this delay is reset.
+* **Relaxed**: The delay between hints increases quicker than in the Normal mode, and when you use a shortcut, the delay gets reduced to a third.
 
 ### Hint customization
 
 Additional **Hint customization** options appear when you click the **Adjust** button:
 
-* **Horizontal offset (px)**
-* **Vertical offset (px)**
-* **OSD font size (pt)**
-* **OSD color (hex code)**
+* **Horizontal offset (px)**: Allows you to adjust the position of the hints right or left in pixels. (Using positive or negative number.) 
+* **Vertical offset (px)**: Allows adjusting the position of the hints down or up in pixels. (Using positive or negative number.)
+
+> **Note:** The same offsets from the above settings currently apply to both the on-screen display and tooltip, so you might need to change these numbers when switching between the two.
+
+* **OSD font size (pt)**: Size of the font in points. (This is applies only to the on-screen display.)
+* **OSD color (hex code)**: Color of the semi-transparent on-screen display hint text in hex color code. (e.g. "ff0000" for red)
 
 ## Output
 
