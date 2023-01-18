@@ -21,7 +21,7 @@ Basics of [[using ZipChord|How to use ZipChord]].
 <img align="right" src="/psoukie/zipchord/wiki/images/zipchord-dictionaries.png" width="320" alt="Dictionaries tab of ZipChord" />
 
 The documentation and help for ZipChord covers the following topics:
-   * [[ZipChord main window tabs|Menu options]]
+   * [[ZipChord main window tabs|Main Window Reference]]
    * [[Add Shortcut window]]
    * [[Tray icon menu]]
    * [[Keyboard and language settings]]
