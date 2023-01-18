@@ -9,16 +9,19 @@ To open the menu, click the _ZipChord_ icon in the Windows tray or press and hol
 The dictionary tab lets you see and change the current keyboard and language settings and chord and shorthand dictionaries. It also lets you individually enable and disable the use of chords and shorthands.
 
 ### Keyboard and language
+
 The "Keyboard and language" section allows you to select and modify settings for different keyboard layouts and languages. Select a predefined setting from the drop down list, or click the **Customize** button to modify the keyboard and language setting or create a new one.
 
 See [[Keyboard and language settings]] for details.
 
 ### Chord dictionary
+
 The "Chord dictionary" section shows the currently used dictionary and the number of [[chords|shortcuts#chords]] that it contains. It allows you to select a different dictionary file using the **Open** button, edit its chords directly in default text editor (**Edit** button), and reload a dictionary when you make changes to the chord file directly in an external editor (**Reload** button).
 
 Uncheck the box **Use chords** if you do not want the chords to be detected while you type.
 
 ### Shorthand dictionary
+
 The "Shorthand dictionary" section functions identically to the "Chord dictionary" described above but controls the [[shorthands|shortcuts#shorthands]]. You can use the **Open** button to select another dictionary, edit the dictionary (**Edit**), and reload it when you make changes directly in an external editor (**Reload**).
 
 Uncheck the box **Use shorthands** to disable the shorthands while you type.
@@ -32,15 +35,25 @@ Uncheck the box **Use shorthands** to disable the shorthands while you type.
 
 <img align="right" src="/psoukie/zipchord/wiki/images/zipchord-detection.png" alt="Detection tab of ZipChord" />
 
-This tab allows you to adjust the sensitivity and rules for the chord recognition. The basic idea behind the chords is that there needs to be a short minimum time that the keys are held together before being released (which is set by the "detection delay").
+This tab allows you to adjust the chord sensitivity and rules for the chord recognition. The basic idea behind the chords is that there needs to be a short minimum time that the keys are held together before being released (which is set by the "detection delay").
 
-**Detection delay:** Depending on your regular typing, you might be holding two or more keys pressed at the same time for longer than the threshold that triggers the chord recognition. This can result in some intended key presses in your regular typing being misinterpreted as chords. In that case, you can increase the number of milliseconds under detection delay.
+### Detection delay
 
-**Restrict chords while typing:** When this option is on, the keyboard is restricted to normal typing and ignores chords, unless the chord is preceded by a space, another chord, permitted punctuation or by moving the cursor. Note that chords defined as suffixes (see the section [[Special characters|Shortcut-dictionaries#special-characters]]) will still be recognized in this mode.
+Depending on your regular typing, you might be holding two or more keys pressed at the same time for longer than the threshold that triggers the chord recognition. This can result in some unintended chords being detected and expanded in the course of your regular typing. In that case, you can increase the number (in milliseconds) under the **Detection delay (ms)**.
 
-**Allow Shift in chords:** When this option is not checked, Shift key behaves normally (when pressed together with a defined chord, it capitalizes the word). By checking this box, this standard functionality is replaced with the ability to define chords that use Shift as a key in the chord. (It makes Shift work like other standard keys and space bar. Use `+` to represent Shift in chords.)
+### Restrict chords while typing
 
-**Delete mistyped chords:** This option allows you to automatically remove unrecognized chords. If you are encountering situations where your intended key presses are being deleted, either do not use this option or increase the number of milliseconds under Input delay.
+When the **Restrict chords while typing** option is on, the keyboard is restricted to normal typing and ignores chords, unless the chord is preceded by a space, another chord, permitted punctuation or by moving the cursor. Note that chords defined as suffixes (see the section [[Special characters|Shortcut-dictionaries#special-characters]]) will still be recognized in this mode.
+
+### Allow Shift in chords
+
+When the **Allow Shift in chords** option is _not_ checked, the Shift key behaves normally; i.e. when pressed together with a defined chord, it capitalizes the word associated with that chord. By checking this box, this standard functionality is replaced with the ability to define chords that use Shift as a key in the chord. (When checked, it makes Shift operate like other standard alphanumerical keys and spacebar.)
+
+> Note: See [[Shift under Special Uses|Shortcut-dictionaries#shift]] on how to represent Shift in chords.
+
+### Delete mistyped chords
+
+The **Delete mistyped chords** option allows you to automatically remove unrecognized chords. If you are encountering situations where your intended key presses are being deleted, either do not use this option or increase the number of milliseconds under "[[Detection delay|main-window#Detection-delay]]". 
 
 ## Hints
 
