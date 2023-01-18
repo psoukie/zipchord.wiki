@@ -4,7 +4,8 @@
 
 * [[Features]]
 * [[Privacy]]
-* [[Installation]]
+
+### [[Installation]]
 
 ### [[How to use ZipChord]]
 
