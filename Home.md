@@ -26,9 +26,9 @@ The documentation and help for ZipChord covers the following topics:
    * [[Tray icon menu]]
    * [[Keyboard and language settings]]
 
-## [[Shortcut dictionaries]]
+## Shortcuts
 
-Information about the format of and tips for the [[shortcut dictionaries]].
+More technical information about the [[shortcuts]] in general and the format of [[shortcut dictionaries]] and tips for how to use them.
 
 ## Other Resources
 
