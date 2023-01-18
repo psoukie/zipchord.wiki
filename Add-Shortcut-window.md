@@ -21,3 +21,7 @@ Unless there is a conflict with an existing shortcut, your entry will be saved i
 ## Editing the Dictionaries
 
 To quickly add multiple entries or change existing entries in the dictionary, you can open the dictionary for [[editing|menu-options#dictionaries]]. Please refer to information about the [[dictionary format|shortcut-dictionaries]] when modifying these files.
+
+### Read Next
+
+[[Tray icon menu]]
