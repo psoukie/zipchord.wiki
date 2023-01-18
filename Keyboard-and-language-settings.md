@@ -21,3 +21,7 @@ The "Locale settings" section on the right side of this window shows the detaile
 - **Follow by space**: List of keys that should be followed by a smart space (when smart spaces are enabled after punctuation).
 - **Capitalize after**: List of keys after which the next word should be capitalized (when automated capitaliation is used).
 - **Other**: Any other keys that should be recognized as punctuation.
+
+### Read Next
+
+[[Shortuct Dictionaries]]
