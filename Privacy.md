@@ -10,3 +10,7 @@ To ensure you can trust this program, ZipChord adheres to several principles:
 > **Notes**
 > 1. Bad actors can create malicious programs in AutoHotkey (just like in any other language), but AutoHotkey itself is completely safe.
 > 2. There are links available to new releases and documentation. This means there is no automated update notification available.
+
+### Read Next
+
+[[Installation]]
