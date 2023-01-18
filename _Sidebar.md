@@ -4,22 +4,27 @@
 
 * [[Features]]
 * [[Privacy]]
-* [[Installation]]
+
+### [[Installation]]
 
 ### [[How to use ZipChord]]
 
-### User Interface
+### User Interface Reference
 
-* [[Main ZipChord window|Menu options]]
-    * [[Dictionaries|Menu options#dictionaries]]
-    * [[Keyboard and language settings]]
-    * [[Detection|Menu options#detection]]
-    * [[Hints|Menu options#hints]]
-    * [[Output|Menu options#output]]
-    * [[About|Menu options#about]]
+* [[Main ZipChord window|Main Window]]
+    * [[Dictionaries|Main Window#dictionaries]]
+    * [[Detection|Main-Window#detection]]
+    * [[Hints|Main Window#hints]]
+    * [[Output|Main Window#output]]
+    * [[About|Main Window#about]]
 * [[Add Shortcut window]]
 * [[Tray icon menu]]
+* [[Keyboard and language settings]]
 
-### [[Shortcut dictionaries]]
+### Shortcuts
 
+* [[Shortcuts]]
+    * [[Chords|shortcuts#chords]]
+    * [[Shorthands|shortcuts#shorthands]]
+* [[Shortcut dictionaries]]
 <br>

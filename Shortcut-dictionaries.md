@@ -27,7 +27,7 @@ Spacebar can be included in chords (simply type a space in the chord, e.g. "` w`
 
 ### Shift
 
-The Shift key can be optionally used as part of chords. If this feature is enabled ("Allow Shift in chords" on the [["Chord detection"|menu-options#detection]] tab), use the character `+` (plus) to represent the Shift key when defining chords within the app, or directly in the dictionary file.
+The Shift key can be optionally used as part of chords. If this feature is enabled ("Allow Shift in chords" on the [["Detection"|main-window#detection]] tab), use the character `+` (plus) to represent the Shift key when defining chords within the app, or directly in the dictionary file.
 
 ### Affixes
 
@@ -42,7 +42,7 @@ Note that chord detection works for suffixes and all chords will also be detecte
 
 Non-alphanumeric keys can be entered using expressions in curly braces: {Left}, {Right}, {Up}, {Down} to move the cursor, or {Tab}, {Backspace} and {Enter} can all be used. When using these control keys (detected by the presence of the character "{"), the expression in the expanded text is interpreted based on AutoHotkey's naming for modifiers and special keys.
 
-See also: [[Special keys in shorthands]] 
+See also: [[Special keys in shortcuts]] 
 
 ### Combos
 
