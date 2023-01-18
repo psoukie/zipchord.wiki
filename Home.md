@@ -8,18 +8,27 @@ Check out a list of ZipChord's main [[features]].
 
 ZipChord maintains your [[privacy]] and does not store, send or receive any data.
 
+## [[Installation]]
+
+How to [[install|installation]] ZipChord on Windows.
+
+## [[How to use ZipChord]]
+
+Basics of [[using ZipChord|How to use ZipChord]].
+
 ## User Interface Reference
 
 <img align="right" src="/psoukie/zipchord/wiki/images/zipchord-dictionaries.png" width="320" alt="Dictionaries tab of ZipChord" />
 
 The documentation and help for ZipChord covers the following topics:
-   * [[Installation]]
-   * [[How to use ZipChord]]
-   * [[Menu options]]
+   * [[ZipChord main window tabs|Menu options]]
    * [[Add Shortcut window]]
    * [[Tray icon menu]]
-   * [[Shortcut dictionaries]]
    * [[Keyboard and language settings]]
+
+## [[Shortcut dictionaries]]
+
+Information about the format of and tips for the [[shortcut dictionaries]].
 
 ## Other Resources
 
