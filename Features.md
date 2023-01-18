@@ -8,4 +8,5 @@ ZipChord's features are centered around making your typing faster and more comfo
 - Configurable [[keyboard and language settings]]
 
 ### Read Next
+
 [[Privacy]]
