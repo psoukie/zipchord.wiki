@@ -20,6 +20,7 @@
 * [[Add Shortcut window]]
 * [[Tray icon menu]]
 * [[Keyboard and language settings]]
+* [[Application Keyboard Shortcuts window]]
 
 ### Shortcuts
 
