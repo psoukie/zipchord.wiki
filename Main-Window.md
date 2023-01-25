@@ -53,13 +53,46 @@ When the **Allow Shift in chords** option is _not_ checked, the Shift key behave
 
 ### Delete mistyped chords
 
-The **Delete mistyped chords** option allows you to automatically remove unrecognized chords. If you are encountering situations where your intended key presses are being deleted, either do not use this option or increase the number of milliseconds under "[[Detection delay|main-window#Detection-delay]]". 
+The **Delete mistyped chords** option allows you to automatically remove unrecognized chords. If you are encountering situations where your intended key presses are being deleted, either do not use this option or increase the number of milliseconds under [[Detection delay|main-window#Detection-delay]].
+
+### Expand shorthands immediately
+
+When **Expand shorthands immediately** is enabled, shorthands are expanded without waiting for space or punctuation. Normally, a [[shorthand|shortcuts#shorthands]] gets detected and expanded only for separate "words" to avoid unintended behavior when the shorthand coincides with the start of a regular word. If you prefer for the shorthand to be expanded without waiting for a space or punctuation, enable this option.
 
 ## Hints
 
-TBD
-
 <img align="right" src="/psoukie/zipchord/wiki/images/zipchord-hints.png" alt="Hints tab" />
+
+The **Hints** tab allows you to tailor if, how and how frequently you want to be reminded of the shortcuts available in your dictionaries. Hints appear when you type a word normally which has a chord or shorthand associated with it. When you type normally (without chords and shorthands), the hints will (depending on the setting) appear gradually less often to get out of the way.
+
+This tab has the following options:
+
+### Show hints for shortcuts in dictionaries
+
+This checkbox controls whether hints will be shown. Note that when this box is checked, hints will be shown only for the dictionaries that are enabled on the [[Dictionaries tab|main window#dictionaries]].
+
+### Hint location
+
+The hints will appear either on a semi-transparent **On-screen display** or as **Tooltips** near the caret (cursor) based on what you select in the **Hint location** drop-down list.
+
+### Hints frequency
+
+The **Hints frequency** drop-down list lets you select how often you want to see the hints for the words you typed regularly that have a shortcut:
+* **Always**: ZipChord will always show a hint if it detects you typed a word that has a shortcut in an enabled dictionary.
+* **Normal**: The delay between hints gets progressively longer with each displayed hint. When you use a shortcut, this delay is reset.
+* **Relaxed**: The delay between hints increases quicker than in the Normal mode, and when you use a shortcut, the delay gets reduced to a third.
+
+### Hint customization
+
+Additional **Hint customization** options appear when you click the **Adjust** button:
+
+* **Horizontal offset (px)**: Allows you to adjust the position of the hints right or left in pixels. (Using positive or negative number.) 
+* **Vertical offset (px)**: Allows adjusting the position of the hints down or up in pixels. (Using positive or negative number.)
+
+> **Note:** The same offsets from the above settings currently apply to both the on-screen display and tooltip, so you might need to change these numbers when switching between the two.
+
+* **OSD font size (pt)**: Size of the font in points. (This is applies only to the on-screen display.)
+* **OSD color (hex code)**: Color of the semi-transparent on-screen display hint text in hex color code. (e.g. "ff0000" for red)
 
 ## Output
 
@@ -67,23 +100,27 @@ TBD
 
 This tab allows you to change the typing and chord behavior to adjust how spaces and capitalization are handled around chords and punctuation.
 
-**Smart spaces**: The smart spaces--when enabled--ensure correct spacing around chords and punctuation. This means that spaces are added automatically if you haven't typed one manually, but the smart spaces are also dynamically removed if they are followed by punctuation or you type another space manually. Smart spaces can be enabled to be inserted as follows:
+### Smart spaces
+
+The **Smart spaces** section allows you to let ZipChord automatically apply and adjusts spaces around chords and punctuation. This means that spaces are added automatically if you haven't typed one manually, but the smart spaces are also dynamically removed if they are followed by punctuation, or if you type another space manually that would duplicate the smart space. Smart spaces can be individually enabled to be inserted in following contexts:
 - **In front of chords**
-- **After chords**
+- **After chords and shorthands**
 - **After punctuation**
+
+### Auto-capitalization
 
 **Auto-capitalization** offers three options:
 - **Off:** Automatic capitalization is not used. (To manually capitalize a chorded word, press Shift in parallel with the chord entry.)
-- **For chords only:** Text is automatically capitalized only for words entered using chords.
+- **For shortcuts:** Text is automatically capitalized only for words entered using chords and shorthands.
 - **For all input:** All text is automatically capitalized even for regular typing.
 
-**Output delay:** In some situations, the window you are typing in might be outputting the chords with some distortions (where keystrokes are replaced incorrectly). In that case, you can try setting the Output delay to 50ms, which can solve the issue.
+### Output delay
+
+In some situations, the window you are typing in might be outputting the chords with some distortions (where keystrokes are replaced incorrectly). In that case, you can try setting the **Output delay (ms)** to about 50 milliseconds, which can solve the issue.
 
 ## About
 
-The About tab shows you the information about the current version with links to this documentation and latest releases. There is also a checkbox for debugging that can help when submitting bug reports:  
-
-**Log this session (debugging):** When enabled, ZipChord will start store debugging information after you click **OK**. Type the input that exhibits a problem. When you reopen the ZipChord menu, the debugging will stops, and the text file with the debugging info will open.
+The **About** tab shows you the version and license information about ZipChord with links to this documentation and latest releases. 
 
 ### Read Next
 
