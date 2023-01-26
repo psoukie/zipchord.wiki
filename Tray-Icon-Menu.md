@@ -12,7 +12,7 @@ The tray menu items also show which keyboard shortcuts are currently assigned an
 
 > **Note**
 >
-> If you are using the "Developer" version of ZipChord, the tray icon menu also includes the items to **[[Open Key Visualizer|Key Visualization window]]** window and **[[Open Test Console|ZipChord Test Automation Console]]**
+> If you are using the "Developer" version of ZipChord, the tray icon menu also includes the items to **[[Open Key Visualizer|Key Visualization window]]** window and **[[Open Test Console|Test Automation Console]]**
 
 ### Read Next
 
