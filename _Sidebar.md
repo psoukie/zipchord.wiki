@@ -28,4 +28,9 @@
     * [[Chords|shortcuts#chords]]
     * [[Shorthands|shortcuts#shorthands]]
 * [[Shortcut dictionaries]]
+
+### "Developer" version
+
+* [[Key Visualization window]]
+* [[Test Automation Console]]
 <br>
