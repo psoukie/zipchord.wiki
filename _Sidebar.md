@@ -20,6 +20,7 @@
 * [[Add Shortcut window]]
 * [[Tray icon menu]]
 * [[Keyboard and language settings]]
+* [[Application Keyboard Shortcuts window]]
 
 ### Shortcuts
 
@@ -27,4 +28,9 @@
     * [[Chords|shortcuts#chords]]
     * [[Shorthands|shortcuts#shorthands]]
 * [[Shortcut dictionaries]]
+
+### "Developer" version
+
+* [[Key Visualization window]]
+* [[Test Automation Console]]
 <br>

@@ -6,7 +6,7 @@ Check out a list of ZipChord's main [[features]].
 
 ## [[Privacy]]
 
-ZipChord maintains your [[privacy]] and does not store, send or receive any data.
+ZipChord respects your [[privacy]] and does not store, send or receive any data.
 
 ## [[Installation]]
 
