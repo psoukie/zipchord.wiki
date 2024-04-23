@@ -18,5 +18,6 @@ While you operate the console, ZipChord application is suspended (unless you use
 * **record**: Records input and/or output of your interaction to a file.
 * **show**: Shows the contents of a file.
 * **test**: Runs and compares results of a test case or a set of cases.
+* **version**: Shows the version number of ZipChord.
 
 For more information on a specific command, type 'help <command>' in the console.
