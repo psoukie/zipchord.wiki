@@ -32,11 +32,11 @@ While it is possible to extend or [[build your chord dictionary|building-diction
 
 ### Chained Chords
 
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-compound-chords.gif" alt="Dynamic chained chords animation" />
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-compound-chords.gif" width="408" alt="Dynamic chained chords animation" />
 
 Chords can be 'chained' with other chords and key presses to produce different text based on the sequence. For example, typing `R` followed by a chord `D`+`F` could produces "recipient", or (as in the animation) a chord `T`+`K` followed by chord `;`+`G` first prints "take" and then changes it to "taking".
 
-See how to define the chained chords using [[Add Shortcut|add-shortcut-window#chained-chords]] and in [[chord dictionaries|shortcut-dictionaries#chord-dictionaries]].
+See [[chord dictionaries|shortcut-dictionaries#chord-dictionaries]] on how to define the chained chords. The same space-separated definitions can be used in the [[Add Shortcut|add-shortcut-window#chained-chords]] window.
 
 ## Shorthands
 

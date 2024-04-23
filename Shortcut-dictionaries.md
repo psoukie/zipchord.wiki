@@ -25,9 +25,9 @@ Entries in chord dictionaries can use simple chords or also chained chords. In c
 ```
 da	day	Pressing D+A together produces 'day'
 da 1	Monday	Pressing D+A followed by 1 produces 'Monday'
- y	yes	Pressing Spacebar+Y prints 'yes'(The first character is a space) 
-r df	recipient	Typing `R` followed by a chord `D`+`F` produces "recipient"
- w  a	Washington	Spacebar+W followed by Spacebar+A (this entry is typed with two spaces between n and c)
+ y	yes	Pressing Spacebar+Y prints 'yes'. (The first character is a space) 
+r df	recipient	Pressing R followed by chord D+F produces "recipient"
+ w  a	Washington	Spacebar+W followed by Spacebar+A. (Typed with two spaces between n and c)
 ```
 
 ### Duplicate entries in chord dictionaries
