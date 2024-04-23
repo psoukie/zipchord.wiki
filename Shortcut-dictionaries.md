@@ -6,15 +6,31 @@ ZipChord uses separate text files with dictionaries of entries for [[chords|shor
 
 Shortcut dictionaries are Tab-separated text files which define each chord or shorthand on a separate line (or row). Each entry is defined as follows:
 
-* Lowercase keys that form the chord (the key order does not matter, spacebar is represented by a single space)
-* A single Tab character (which separates the first -- shortcut -- column from the second column containing the expanded text)
-* The expanded word or phrase that the shortcut produces. (In lowercase unless it is a proper name.)
+* Lowercase keys that form the chord or shorthand.
+* A Tab character which separates the shortcut from the second column.
+* The expanded word or phrase that the shortcut produces.
+* And optionally a second Tab character followed by a comment in the third column.
 
->**Note:** Spaces cannot be used instead of Tab in the shortcut dictionary.
+>**Notes:**
+> * In chord definitions, the order of the keys does not matter.
+> * You can include spacebar as part of the shortcut, use a single space as the first character in the chord definition.
+> * Note that blank lines (rows) and lines without a Tab are ignored so they can be used as comments.
+> * The expanded text should be lowercase, unless it should be always capitalized.
+> * To separate the columns in the shortcut dictionary, you need to use the Tab character.
 
-Note that blank lines (rows), lines without a tab, and lines with no text in the first column are ignored. Lines without tabs can be used as comments, and additional text or comments that do not affect the functionality can also be placed in column three, four etc.
+## Chord dictionaries
 
-## Duplicate entries in chord dictionaries
+Entries in chord dictionaries can use simple chords or also chained chords. In chained chords, individual chords and keypresses are separated by spaces in the definition. The third column can be used for comments:
+
+```
+da	day	Pressing D+A together produces 'day'
+da 1	Monday	Pressing D+A followed by 1 produces 'Monday'
+ y	yes	Pressing Spacebar+Y prints 'yes'(The first character is a space) 
+r df	recipient	Typing `R` followed by a chord `D`+`F` produces "recipient"
+ w  a	Washington	Spacebar+W followed by Spacebar+A (this entry is typed with two spaces between n and c)
+```
+
+### Duplicate entries in chord dictionaries
 
 ZipChord will notify you if two words are attempting to use the same chord, such as in the following example where two words are using the chord **`W`** + **`N`**.
 ```

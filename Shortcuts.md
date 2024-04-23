@@ -20,7 +20,7 @@ This is how we describe that the keys **W** and **O** (the "shortcut") should be
 >
 > This means, we use the unmodified key for "@" which is **2**. While typing, the Shift key can be used to either capitalize the expanded text of a chord, or as its own special key (depending on the [[setting|main window#detection]]).
 
-The shortcuts have two types, and one of them has an additional limitation:
+There are two types of shortcuts:
 
 ## Chords
 
@@ -29,6 +29,14 @@ Chords are two or more alphanumerical keys that are briefly pressed at the same 
 Chording is a very effective way of entering text, but because the combinations of keys have to be [[unique|building-dictionaries#chords]]. Without a complex system (and a suitable physical keyboard), it would be difficult to replace all typing with chords.
 
 While it is possible to extend or [[build your chord dictionary|building-dictionaries#chords]] to as many entries as you like, thanks to the Zipf's law, you can gain a huge benefit even with a relatively small number of chords.
+
+### Chained Chords
+
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-compound-chords.gif" alt="Dynamic chained chords animation" />
+
+Chords can be 'chained' with other chords and key presses to produce different text based on the sequence. For example, typing `R` followed by a chord `D`+`F` could produces "recipient", or (as in the animation) a chord `T`+`K` followed by chord `;`+`G` first prints "take" and then changes it to "taking".
+
+See how to define the chained chords using [[Add Shortcut|add-shortcut-window#chained-chords]] and in [[chord dictionaries|shortcut-dictionaries#chord-dictionaries]].
 
 ## Shorthands
 
