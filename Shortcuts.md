@@ -40,11 +40,9 @@ See [[chord dictionaries|shortcut-dictionaries#chord-dictionaries]] on how to de
 
 ## Shorthands
 
-A shorthand is a sequence of keys which gets replaced with its expanded text when the keys are typed in the same order as a separate word (this means starting and -- [[depending on the settings|main-window#detection]] -- also ending with a space or punctuation).
+A shorthand is a sequence of keys which gets replaced with its expanded text when the keys are typed in order. (The shorthand typing has to start after a space, punctuation, or Enter, and gets expanded&mdash;depending on [[the settings|main-window#detection]]&mdash;when another space or punctuation is typed).
 
-Even though a shorthand is a bit less effective than a chord, the fact that all keys don't need to be pressed simultaneously and different combinations of the same keys are unique makes shorthands more flexible. 
-
-ZipChord comes with a dictionary of predefined shorthands based on a list of 5,000 most common English words.
+Shorthands use regular typing instead of simultanous key presses. ZipChord comes with a dictionary of predefined shorthands based on a list of 5,000 most common English words.
 
 ### Read Next
 
