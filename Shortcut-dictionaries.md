@@ -71,9 +71,9 @@ Note that chord detection works for suffixes and all chords will also be detecte
 
 ### Special Keys in Expanded Text
 
-Non-alphanumeric keys can be entered using expressions in curly braces: {Left}, {Right}, {Up}, {Down} to move the cursor, or {Tab}, {Backspace} and {Enter} can all be used. When using these control keys (detected by the presence of the character "{"), the expression in the expanded text is interpreted based on AutoHotkey's naming for modifiers and special keys.
+Non-alphanumeric keys can be entered using expressions in curly braces: `{Left}`, `{Right}`, `{Up}`, `{Down}` to move the cursor, and `{Tab}`, `{Backspace}`,  and `{Enter}` can all be used. To print curly braces (which are useful for in programming), use `{{}` and `{}}` in the expanded text.
 
-See also: [[Special keys in shortcuts]] 
+When using these special keys, the expanded text is interpreted using AutoHotkey's syntax for modifiers and special keys.
 
 ### Combos
 
