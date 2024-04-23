@@ -22,6 +22,27 @@ The "Locale settings" section on the right side of this window shows the detaile
 - **Capitalize after**: List of keys after which the next word should be capitalized (when automated capitaliation is used).
 - **Other**: Any other keys that should be recognized as punctuation.
 
+### Advanced Note
+
+Special keys without printed output, such as Print Screen or F1&mdash;F12, can also be included in **All keys** using a special notation `{special_key:symbol}` or `{special_key=symbol}` where the _special_key_ is an AutoHotkey code of the key (such as "F1" or "PrintScreen") and the _symbol_ is a character accessed using Shift (such as "|" or "*") that represents the key in [[shortcut dictionaries]]. The notation with `:` separator does not override the key's functionality, while the `=` separator causes the special key to be bypassed.
+
+#### Example
+We want to recognize keys **F1** and **Print Screen** in chords and shorthands in a way that blocks the function of F1 but does not interfere with Print Screen. We will choose `*` to represent F1 and `&` as Print Screen in dictionaries. Include the notation for these special keys in the **All keys** field. For example (in US English layout):
+
+```
+{F1=*}{PrintScreen:&}`1234567890-=qwertyuiop[]\asdfghjkl;'zxcvbnm,./
+```
+
+Now, the following chords, for example, would work: 
+
+```
+*s	My Signature	(F1 + S will output "My Signature")
+&df	dumbfounded	(Triggered by chord PrintScreen + D + F)
+```
+
+Note: The order in which the keys are defined doesn't matter, but characters `{`, `}`, `|`, `+` and `:` are reserved and cannot be used to represent the special keys.
+
+
 ### Read Next
 
 [[Shortcuts]]
