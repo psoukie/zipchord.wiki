@@ -2,7 +2,7 @@
 
 <img align="right" src="https://raw.githubusercontent.com/wiki/psoukie/zipchord/images/zipchord-demo-border.gif" width="500" alt="Example of inputting text using ZipChord" />
 
-With ZipChord, you can type normally using individual keystrokes as usual and combine them with defined shortcuts. ZipChord uses two types of shortcuts: chords and shorthands. You can see both of them in action below.
+With ZipChord, you can type normally using individual keystrokes as usual and combine them with defined shortcuts. ZipChord uses two types of shortcuts: chords and shorthands. You can see both of them in action with the keyboard presses visualized.
 
 ## Demo
 
