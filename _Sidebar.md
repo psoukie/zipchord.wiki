@@ -1,9 +1,6 @@
 ## [[Home]]
 
-### Overview
-
-* [[Features]]
-* [[Privacy]]
+### [[Privacy]]
 
 ### [[Installation]]
 
