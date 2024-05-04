@@ -1,18 +1,24 @@
-To install ZipChord, download either the stand-alone executable (**zipchord-exe-[version].zip**) or an installer (**zipchord-install-[version].zip**) from the [release page](https://github.com/psoukie/zipchord/releases). The files for each release are located under the "Assets" heading.
+To install ZipChord, download and run the installer (**zipchord-install-[version].zip**) from the [release page](https://github.com/psoukie/zipchord/releases). You can also use the stand-alone executable (**zipchord-exe-[version].zip**) or download the source files. The files for each release are located under the "Assets" heading.
 
 > **Note**: You might receive warnings when downloading or running ZipChord. The executable files downloaded from the above link are completely safe. See more details about [[safety and privacy|privacy]].
+
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-install.png" alt="Installation window of ZipChord" />
 
 ## Using the installer
 
 Run the **zipchord-install.exe** file from the downloaded archive.
 
-Select the options for installation folder, folder for dictionary files, and other installation options and follow the prompts to complete the installation.
+You can select the installation folder, folder for dictionary files, and additional installation options. Then click **Install** and follow the prompts to complete the installation.
 
-If you use the installer, it will also create a shortcut for uninstalling ZipChord from the Start menu.
+If you use the installer, it will also register the ZipChord application with Windows so it can be correctly uninstalled.
 
 ## Using the stand-alone executable
 
 If you download and run **zipchord.exe** for the first time, it will offer downloading two starting dictionary files (chords-en-qwerty.txt and shorthands-english.txt). It will also place a configuration file (config.ini) and keyboard and language settings file (locales.ini) and a license document in the default AppData folder.
+
+## Running or compiling the script
+
+If you'd like to run the uncompiled ZipChord script, download all the _.ahk_ files from the `/source` folder in the repository and run the `zipchord.ahk` file using AutoHotkey. 
 
 ## Dictionaries
 
