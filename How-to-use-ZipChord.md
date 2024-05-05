@@ -16,7 +16,7 @@ To make the experience better, ZipChord uses smart spaces to add (or dynamically
 
 You can also look through the [[dictionaries|shortcut-dictionaries]] to get a sense of how the default dictionaries work.
 
-You can also turn the chord and shorthand recognition on and off on the main tab [Dictionaries|Main Window#dictionaries]].
+You can also turn the chord and shorthand recognition on and off on the main tab [[Dictionaries|Main Window#dictionaries]].
 
 ## Adding New Shortcuts
 
@@ -28,7 +28,7 @@ To define the shortcut, type the individual keys (without Shift) into the Chord 
 
 > **Tips**
 > * You can open the Add Shortcut window without any text selected and fill out the expanded text yourself.
-> * See [[Add Shortcut window]] for more details and additional tips about adding shortcuts. 
+> * See [[Add Shortcut window]] for more details and additional tips about adding shortcuts.
 
 ## Summary
 
@@ -37,6 +37,10 @@ To define the shortcut, type the individual keys (without Shift) into the Chord 
 * [[Shorthands|shortcuts#shorthands]] are entered normally like standalone words, and when you complete the shorthand by pressing a space or punctuation, it gets expanded to its full word.
 
 * Press and hold **Ctrl+C** to define new chords and shorthands. You can first select the word(s) you want the shortcut to expand to.
+
+> **Tips**
+> * Outside of using automatic capitalization and pressing Shift together with chords, you can also capitalize the following chord by pressing and releasing Shift before using the chord.
+> * Shorthands are ignored right after you move a caret to a new place to avoid unexpected words being printed out. Briefly pressing Shift also enables the shorthand recognition (without automatically capitalizing the word). 
 
 ### Read Next
 

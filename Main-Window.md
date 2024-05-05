@@ -65,22 +65,29 @@ When **Expand shorthands immediately** is enabled, shorthands are expanded witho
 
 The **Hints** tab allows you to tailor if, how and how frequently you want to be reminded of the shortcuts available in your dictionaries. Hints appear when you type a word normally which has a chord or shorthand associated with it. When you type normally (without chords and shorthands), the hints will (depending on the setting) appear gradually less often to get out of the way.
 
+If enababled, typing efficiency occassionally shows a graphical and percentage representation of the portion of words entered using chords, shorthands, and manual typing. This efficiency reflects the last 100 words.
+
 This tab has the following options:
 
-### Show hints for shortcuts in dictionaries
+### Show hints
 
-This checkbox controls whether hints will be shown. Note that when this box is checked, hints will be shown only for the dictionaries that are enabled on the [[Dictionaries tab|main window#dictionaries]].
+The **Show hints** drop-down list lets you select if and how often you want to see the hints for words you type manually which have shortcuts in enabled dictionaries and for your typing efficiency.
+* **Never**: ZipChord will not be showing hints and efficiency statistics.
+* **Relaxed**: There will be longer delays between showing hints, and when you use a shortcut, the delay gets reduced.
+* **Normal**: The delay between hints gets longer with each displayed hint. When you use a shortcut, this delay is reset.
+* **Always**: ZipChord will always show a hint if it detects you typed a word that has a shortcut in an enabled dictionary.
+
+ZipChord shows the typing efficiency after a shortcut is used with a frequency varied based on this setting and also whenever you exceed your record over the past hundred words.
 
 ### Hint location
 
-The hints will appear either on a semi-transparent **On-screen display** or as **Tooltips** near the caret (cursor) based on what you select in the **Hint location** drop-down list.
+The shortcut hints will appear either on a semi-transparent **On-screen display** or as **Tooltips** near the caret (cursor) based on what you select in the **Hint location** drop-down list.
 
-### Hints frequency
+Typing efficiency is always shown in the on-screen display.
 
-The **Hints frequency** drop-down list lets you select how often you want to see the hints for the words you typed regularly that have a shortcut:
-* **Always**: ZipChord will always show a hint if it detects you typed a word that has a shortcut in an enabled dictionary.
-* **Normal**: The delay between hints gets progressively longer with each displayed hint. When you use a shortcut, this delay is reset.
-* **Relaxed**: The delay between hints increases quicker than in the Normal mode, and when you use a shortcut, the delay gets reduced to a third.
+### Show typing efficiency
+
+This checkbox controls whether typing efficiency statistics will be shown on the on-screen display.
 
 ### Hint customization
 
@@ -89,7 +96,7 @@ Additional **Hint customization** options appear when you click the **Adjust** b
 * **Horizontal offset (px)**: Allows you to adjust the position of the hints right or left in pixels. (Using positive or negative number.) 
 * **Vertical offset (px)**: Allows adjusting the position of the hints down or up in pixels. (Using positive or negative number.)
 
-> **Note:** The same offsets from the above settings currently apply to both the on-screen display and tooltip, so you might need to change these numbers when switching between the two.
+> **Note:** The same offsets from the above settings currently apply to both the on-screen display and tooltip, so you might need to adjust these numbers when switching between the two.
 
 * **OSD font size (pt)**: Size of the font in points. (This is applies only to the on-screen display.)
 * **OSD color (hex code)**: Color of the semi-transparent on-screen display hint text in hex color code. (e.g. "ff0000" for red)

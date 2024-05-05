@@ -47,4 +47,4 @@ There are addition resources that you can find under [[Discussions|https://githu
 
 ### Read Next
 
-[[Privacy]]
+[[Installation]]
