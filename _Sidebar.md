@@ -26,8 +26,9 @@
     * [[Shorthands|shortcuts#shorthands]]
 * [[Shortcut dictionaries]]
 
-### "Developer" version
+### Additional features
 
+* [[Configurations and automated switching]]
 * [[Key Visualization window]]
 * [[Test Automation Console]]
 <br>
