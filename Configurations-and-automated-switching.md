@@ -42,7 +42,7 @@ The configuration files can reference different dictionaries, using their own pu
 *	default	(The matching goes from the top; this mapping file uses default.ini for all windows except Excel and VS Code)
 ```
 
-## Restoring normal behavior
+### Restoring normal behavior
 
 `zipchord restore` - returns ZipChord to using the settings and locales based on the information in the AppData settings. 
 
