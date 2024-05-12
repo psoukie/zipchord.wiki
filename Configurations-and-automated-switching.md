@@ -36,8 +36,7 @@ The mapping file is a Tab-delimited text file with pairs of entries on each line
 
 Example mapping file:
 ```
-The configuration files referenced below specialized dictionaries and settings. 
-Excel. (This first line is a comment that would be ignored.)
+The configuration files can reference different dictionaries, using their own punctuation and spacing settings, etc. (This line is ignored as a comment.)
 *Excel*	excel
 * Visual Studio Code	programming
 *	default	(The matching goes from the top; this mapping file uses default.ini for all windows except Excel and VS Code)
