@@ -59,13 +59,17 @@ The **Delete mistyped chords** option allows you to automatically remove unrecog
 
 When **Expand shorthands immediately** is enabled, shorthands are expanded without waiting for space or punctuation. Normally, a [[shorthand|shortcuts#shorthands]] gets detected and expanded only for separate "words" to avoid unintended behavior when the shorthand coincides with the start of a regular word. If you prefer for the shorthand to be expanded without waiting for a space or punctuation, enable this option.
 
-## Hints
+## Display
 
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-hints.png" alt="Hints tab" />
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-display.png" alt="Display tab" />
 
-The **Hints** tab allows you to tailor if, how and how frequently you want to be reminded of the shortcuts available in your dictionaries. Hints appear when you type a word normally which has a chord or shorthand associated with it. When you type normally (without chords and shorthands), the hints will (depending on the setting) appear gradually less often to get out of the way.
+The **Display** tab allows you to tailor what information is diplayed, how, and when: 
 
-If enababled, typing efficiency occassionally shows a graphical and percentage representation of the portion of words entered using chords, shorthands, and manual typing. This efficiency reflects the last 100 words.
+**Hints** appear when you type a word normally which has a chord or shorthand associated with it. When you type normally (without chords and shorthands), the hints will (depending on the setting) appear gradually less often to get out of the way.
+
+If enababled, **typing efficiency** occassionally shows a graphical and percentage representation of the portion of words entered using chords, shorthands, and manual typing. This efficiency reflects the last 100 words.
+
+Lastly, you can select whether ZipChord should open the main settings window when you start the app. 
 
 This tab has the following options:
 
@@ -89,9 +93,13 @@ Typing efficiency is always shown in the on-screen display.
 
 This checkbox controls whether typing efficiency statistics will be shown on the on-screen display.
 
+### Open settings when starting ZipChord
+
+When checked, the main settings window will be open when you start ZipChord. Otherwise, the app launch will be confirmed by briefly displaying a message on the on-screen display. 
+
 ### Hint customization
 
-Additional **Hint customization** options appear when you click the **Adjust** button:
+Additional **Hint customization** options appear when you click the **Adjust OSD** button:
 
 * **Horizontal offset (px)**: Allows you to adjust the position of the hints right or left in pixels. (Using positive or negative number.) 
 * **Vertical offset (px)**: Allows adjusting the position of the hints down or up in pixels. (Using positive or negative number.)
@@ -127,7 +135,11 @@ In some situations, the window you are typing in might be outputting the chords 
 
 ## About
 
-The **About** tab shows you the version and license information about ZipChord with links to this documentation and latest releases. 
+The **About** tab shows you the version and license information about ZipChord with links to this documentation and latest releases. This tab allows you to enable or disable checking for updates. 
+
+### Automatically check for updates
+
+When this option is selected, ZipChord checks for a newever released version on GitHub when launch the app. If a new version is available, a message appears giving you the option to open the release web page so you can manually download the update.
 
 ### Read Next
 
