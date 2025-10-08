@@ -1,4 +1,4 @@
-What we type is ofteno personal and can be sensitive. For this reason, ZipChord is built with strong privacy and security features in mind.
+What we type is often personal and sensitive. For this reason, ZipChord is built with strong privacy and security features in mind.
 
 To ensure you can trust ZipChord, its development philosophy adheres to several principles:
 
