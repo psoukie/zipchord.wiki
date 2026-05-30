@@ -26,7 +26,7 @@ Basics of [[using ZipChord|How to use ZipChord]].
 
 ## User Interface Reference
 
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-dictionaries.png" width="320" alt="Dictionaries tab of ZipChord" />
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-dictionaries.png" width="400" alt="Dictionaries tab of ZipChord" />
 
 The documentation and help for ZipChord covers the following topics:
    * [[ZipChord main window tabs|Main Window]]

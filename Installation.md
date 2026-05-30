@@ -2,7 +2,7 @@ To install ZipChord, download and run the installer (**zipchord-install-[version
 
 > **Note**: You might receive warnings when downloading or running ZipChord. The executable files downloaded from the above link are completely safe. See more details about [[safety and privacy|privacy]].
 
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-install.png" alt="Installation window of ZipChord" />
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-install.png" alt="Installation window of ZipChord" width="400" />
 
 ## Using the installer
 

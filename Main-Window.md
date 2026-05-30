@@ -6,7 +6,7 @@ To open the main ZipChord window, click the _ZipChord_ icon in the Windows tray,
 
 ## Dictionaries
 
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-dictionaries.png" alt="Dictionaries tab of ZipChord" />
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-dictionaries.png" alt="Dictionaries tab of ZipChord" width="400" />
 
 The dictionary tab lets you see and change the current keyboard and language settings and chord and shorthand dictionaries. It also lets you individually enable and disable the use of chords and shorthands.
 

@@ -1,4 +1,4 @@
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-keyboard-and-language.png" alt="Keyboard and language settings in ZipChord" />
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-keyboard-and-language.png" alt="Keyboard and language settings in ZipChord" width="600" />
 
 The **Keyboard and language settings** dialog lets you modify how ZipChord maps physical key positions to characters used to represent them in [[shortcut dictionaries]] and how it handles punctuation, smart spaces, and capitalization.
 

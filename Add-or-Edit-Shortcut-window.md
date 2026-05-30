@@ -1,4 +1,4 @@
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-add-or-edit-shortcut.png" alt="ZipChord's Add or Edit Shortcut window" />
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-add-or-edit-shortcut.png" alt="ZipChord's Add or Edit Shortcut window" width="400" />
 
 The "Add or Edit Shortcut" window can be opened in two ways:
 * By pressing both Shift keys together to open the [[command menu]] and selecting **Add or edit shortcut**.
