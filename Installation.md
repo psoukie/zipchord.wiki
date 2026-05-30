@@ -14,7 +14,7 @@ If you use the installer, it will also register the ZipChord application with Wi
 
 ## Using the stand-alone executable
 
-If you download and run **zipchord.exe** for the first time, it will offer downloading two starting dictionary files (chords-en-qwerty.txt and shorthands-english.txt). It will also place a configuration file (config.ini) and keyboard and language settings file (locales.ini) and a license document in the default AppData folder.
+When you download and run **zipchord.exe** for the first time, it can offer to download two starter dictionary files (`chords-en-qwerty.txt` and `shorthands-english.txt`). It will also place a configuration file (`config.ini`), a keyboard and language settings file (`locales.ini`), and a license document in the default AppData folder.
 
 ## Running or compiling the script
 

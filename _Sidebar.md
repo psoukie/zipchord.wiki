@@ -14,10 +14,10 @@
     * [[Hints|Main Window#hints]]
     * [[Output|Main Window#output]]
     * [[About|Main Window#about]]
-* [[Add Shortcut window]]
+* [[Add or Edit Shortcut window]]
 * [[Tray icon menu]]
+* [[Command menu]]
 * [[Keyboard and language settings]]
-* [[Application Keyboard Shortcuts window]]
 
 ### Shortcuts
 

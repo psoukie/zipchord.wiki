@@ -54,11 +54,11 @@ But there are some special cases and keys that deserve a mention:
 
 ### Spacebar
 
-Spacebar can be included in chords (simply type a space in the chord, e.g. "` w`" (a space and lower-case w) to represent a **`Spacebar`**+**`W`**), number keys, and keys for comma, semicolon etc. (,./;'[]-=\\). Note that Control, Tab and other function keys cannot be used in a chord.
+Spacebar can be included in chords (simply type a space in the chord, e.g. "` w`" (a space and lower-case w) to represent **`Spacebar`**+**`W`**), as can number keys and printable punctuation keys such as `,./;'[]-=\`. Control, Tab, function keys, and other non-printing keys cannot be used in ZipChord shortcuts.
 
 ### Shift
 
-The Shift key can be optionally used as part of chords. If this feature is enabled ("Allow Shift in chords" on the [["Detection"|main-window#detection]] tab), use the character `+` (plus) to represent the Shift key when defining chords within the app, or directly in the dictionary file.
+The Shift key can optionally be used as part of chords. If this feature is enabled ("Allow Shift in chords" on the [[Detection|main-window#detection]] tab), use the character `+` (plus) to represent Shift when defining chords within the app or directly in the dictionary file.
 
 ### Affixes
 
@@ -71,12 +71,18 @@ Note that chord detection works for suffixes and all chords will also be detecte
 
 ### Special Keys in Expanded Text
 
-Non-alphanumeric keys can be entered using expressions in curly braces: `{Left}`, `{Right}`, `{Up}`, `{Down}` to move the cursor, and `{Tab}`, `{Backspace}`,  and `{Enter}` can all be used. To print curly braces (which are useful for in programming), use `{{}` and `{}}` in the expanded text.
+Non-alphanumeric keys can be entered in the expanded text using expressions in curly braces: `{Left}`, `{Right}`, `{Up}`, `{Down}`, `{Tab}`, `{Backspace}`, and `{Enter}`. To print curly braces, use `{{}` and `{}}` in the expanded text.
 
 When using these special keys, the expanded text is interpreted using AutoHotkey's syntax for modifiers and special keys.
+
+### Numeric keypad keys
+
+ZipChord includes built-in stand-ins for printable numeric keypad keys in shortcut definitions (`⓪`..`⑨`, `⊕`, `⊖`, etc.)
+
+See [[full reference|Keyboard and language settings#numeric-keypad-keys]]
+
+Use these symbols directly in chord and shorthand definitions when you want to refer to numeric keypad keys.
 
 ### Combos
 
 You can combine these features for example to create a suffix that also deletes the last letter of the previous word. (In English, this can be useful to modify verbs where you need to drop the last -e. So to write the word "having" using chords, you can use a chord for "have" and then a chord for "ing" that would be expanded to `~{Backspace}ing` -- so it acts as a suffix which removes the last character.)
-
-See also: [[Building Dictionaries]]

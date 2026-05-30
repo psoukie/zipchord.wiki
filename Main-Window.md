@@ -1,4 +1,6 @@
-To open the menu, click the _ZipChord_ icon in the Windows tray or press and hold **Ctrl-Shift-C** until the menu appears.
+To open the main ZipChord window, click the _ZipChord_ icon in the Windows tray, or press both Shift keys together to open the [[command menu]] and select it from the menu.
+
+> **Tip:** Press Shift keys together followed by letter `O` to quickly open the main window.
 
 > **Note:** Except for opening and reloading the dictionaries, the changes you make on the tabs of this window do not take effect until you click the **Apply** or **OK** button.
 
@@ -10,7 +12,7 @@ The dictionary tab lets you see and change the current keyboard and language set
 
 ### Keyboard and language
 
-The "Keyboard and language" section allows you to select and modify settings for different keyboard layouts and languages. Select a predefined setting from the drop down list, or click the **Customize** button to modify the keyboard and language setting or create a new one.
+The "Keyboard and language" section lets you select and modify settings for different Windows keyboard layouts and punctuation/capitalization behavior. Select a setting from the drop-down list, or click **Customize** to modify it or create a new one.
 
 See [[Keyboard and language settings]] for details.
 
@@ -28,7 +30,7 @@ Uncheck the box **Use shorthands** to disable the shorthands while you type.
 
 > **Notes**
 > * See [[Shortcut dictionaries]] for more details about the format of chord and shorthand dictionary files and advanced features.
-> * When you add shortcuts by holding Ctrl-C or using the [[Add Shortcut|Add Shortcut window]] command from the [[tray icon menu]], the new shortcut is added directly into the relevant dictionary, and you do not need to open the menu to edit or reload it.
+> * When you Add or Edit Shortcuts by using **Add or edit shortcut** from the [[command menu]], the new shortcut is added directly into the relevant dictionary, and you do not need to open the menu to edit or reload it.
 > * Even though the interface for chords and shorthands is identical, their dictionaries are not interchangeable because the same key cannot be used more than once in a chord.
 
 ## Detection
@@ -63,11 +65,11 @@ When **Expand shorthands immediately** is enabled, shorthands are expanded witho
 
 <img align="right" src="/psoukie/zipchord/wiki/images/zipchord-display.png" alt="Display tab" />
 
-The **Display** tab allows you to tailor what information is diplayed, how, and when: 
+The **Display** tab allows you to tailor what information is displayed, how, and when:
 
 **Hints** appear when you type a word normally which has a chord or shorthand associated with it. When you type normally (without chords and shorthands), the hints will (depending on the setting) appear gradually less often to get out of the way.
 
-If enababled, **typing efficiency** occassionally shows a graphical and percentage representation of the portion of words entered using chords, shorthands, and manual typing. This efficiency reflects the last 100 words.
+If enabled, **typing efficiency** occasionally shows a graphical and percentage representation of the portion of words entered using chords, shorthands, and manual typing. This efficiency reflects the last 100 words.
 
 Lastly, you can select whether ZipChord should open the main settings window when you start the app. 
 
@@ -139,8 +141,8 @@ The **About** tab shows you the version and license information about ZipChord w
 
 ### Automatically check for updates
 
-When this option is selected, ZipChord checks for a newever released version on GitHub when launch the app. If a new version is available, a message appears giving you the option to open the release web page so you can manually download the update.
+When this option is selected, ZipChord checks for a newer released version on GitHub when the app starts. If a new version is available, a message appears giving you the option to open the release page and download the update manually.
 
 ### Read Next
 
-[[Add Shortcut window]]
+[[Add or Edit Shortcut window]]

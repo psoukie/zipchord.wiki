@@ -1,4 +1,4 @@
-The Test Automation Console is included in the ZipChord "Developer" versions, and it is used in the development of ZipChord. Since ZipChord is open source software, it is included in this release.
+The Test Automation Console is included in the ZipChord "Developer" mode and is used in the development of ZipChord. Since ZipChord is open source software, it is included in the release.
 
 When you run ZipChord Developer version from the Start menu or by executing `zipchord dev`, you can access the test console from the Tray Menu by clicking **Open Test Console**.
 
@@ -6,7 +6,7 @@ While you operate the console, ZipChord application is suspended (unless you use
 
 * **add**: Adds an existing test case to a test set.
 * **compare**: Shows differences between two output files.
-* **compose**: Creates a test case from a given configartion and input file.
+* **compose**: Creates a test case from a given configuration and input file.
 * **config**: Shows, saves or loads app configuration and keyboard settings.
 * **delete**: Deletes the specified file.
 * **exit**: Exits the console and ZipChord.

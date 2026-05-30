@@ -1,4 +1,4 @@
-ZipChord keeps its settings (dictionaries, selected locale, detection options etc.) in a settings file stored in the user’s AppData folder. In addition to this, these settings together with the locale (which defines the keyboard and punctuation settings for a specific language) can be saved into configuration files. These configuration files can be further modified through ZipChord main window, loaded, or combined with a mapping file to automatically switch based on the active window.
+ZipChord keeps its settings (dictionaries, selected locale, detection options etc.) in a settings file stored in the user’s AppData folder. In addition to this, these settings together with the selected keyboard and language setting can be saved into configuration files. These configuration files can be further modified through the ZipChord main window, loaded, or combined with a mapping file to switch automatically based on the active window.
 
 Configurations are currently supported only through command line options.
 
@@ -19,11 +19,11 @@ The following options are available with ZipChord already running. Simply run a 
   
 ### Pausing ZipChord
 
-`zipchord {pause|resume}` - pauses or resumes ZipChord. This is command is equivalent to pausing ZipChord using the button in the main UI, tray icon, or to using the defined keyboard shortcut for this function.
+`zipchord {pause|resume}` - pauses or resumes ZipChord. This command is equivalent to pausing ZipChord using the button in the main UI, the tray icon menu, or the [[command menu]].
 
 ### Automated configuration switching
 
-`zipchord follow <mapping_file>` - loads a mapping file which defines what configuration should be automatically loaded based on titles of application windows (as seen during the task switching). The first matching entry will be load. See below for the specification of the mapping file.
+`zipchord follow <mapping_file>` - loads a mapping file which defines what configuration should be automatically loaded based on titles of application windows (as seen during task switching). The first matching entry will be loaded. See below for the specification of the mapping file.
 
 ### Mapping file
 

@@ -1,46 +1,63 @@
 <img align="right" src="/psoukie/zipchord/wiki/images/zipchord-keyboard-and-language.png" alt="Keyboard and language settings in ZipChord" />
 
-The "Keyboard and Language Settings" dialog allows you to create or modify which keys ZipChord recognizes while you are typing (depending on your keyboard layout) and language settings to adjust how it treats smart spaces and capitalization.
+The **Keyboard and language settings** dialog lets you modify how ZipChord maps physical key positions to characters used to represent them in [[shortcut dictionaries]] and how it handles punctuation, smart spaces, and capitalization.
 
-**Locale name**: Name the keyboard and language setting which is currently shown. (The name does not influence the functionality.)
+**Locale name**: The name of the currently shown keyboard and language setting.
 
-You can use the **Rename** button to rename the selected setting, delete it using the **Delete** button, or use the **New** button to create a new locale setting.
+Use **Rename** to rename the selected setting, **Delete** to remove it, or **New** to create another setting.
 
-## Locale Settings
+When you click the **New** button, ZipChord is going to suggest the layout name based on the currently selected Windows keyboard layout and then pre-populate the mapping to match that layout. 
 
-The "Locale settings" section on the right side of this window shows the detailed settings of the selected locale. (When you create a new locale setting, this area will be pre-populated with default US English values for new locale settings.)
+## Keyboard mapping
 
-> **IMPORTANT**
-> When filling out the fields in this area:
-> * Do not press Shift or other modifier keys when you are entering the keys. Even the list of keys under the _If Shift was pressed_ column should be entered without pressing Shift. For example (on English keyboard), to include an exclamation point (`!`), you would enter "`1`" under the _If Shift was pressed_ column.
-> * Do not include dead keys (keys that do not produce a character without pressing the next key).
-> * Type all characeters one after another. (Do not separate the characters by space or comma, and do not include space as a key).
+The keyboard area on the right shows the physical key mapping that ZipChord uses for shortcuts. Each button represents one physical key. The label on the button is the character assigned to that key for the selected layout.
 
-- **All keys**: Enter a list of all the keys that can be typed from this keyboard layout.
-- **Remove space before**: Enter two sets of keys that -- when typed -- should have any preceding smart space removed from the output. For the set of keys "If Shift was pressed," do not press Shift.
-- **Follow by space**: List of keys that should be followed by a smart space (when smart spaces are enabled after punctuation).
-- **Capitalize after**: List of keys after which the next word should be capitalized (when automated capitaliation is used).
-- **Other**: Any other keys that should be recognized as punctuation.
+- Click a key button to assign a different character to that physical key.
+- Click **Auto-detect** to fill the keyboard mapping from the currently active Windows keyboard layout.
+- Use a separate ZipChord setting for each Windows keyboard layout you want to use regularly.
 
-> ### Advanced Note
-> 
-> Special keys without printed output, such as Print Screen or F1&mdash;F12, can also be included in **All keys** using a special notation `{special_key:symbol}` or `{special_key=symbol}` where the _special_key_ is an AutoHotkey code of the key (such as "F1" or "PrintScreen") and the _symbol_ is a character accessed using Shift (such as "|" or "*") that represents the key in [[shortcut dictionaries]]. The notation with `:` separator does not override the key's functionality, while the `=` separator causes the special key to be bypassed.
-> 
-> #### Example
-> We want to recognize keys **F1** and **Print Screen** in chords and shorthands in a way that blocks the function of F1 but does not interfere with Print Screen. We will choose `*` to represent F1 and `&` as Print Screen in dictionaries. Include the notation for these special keys in the **All keys** field. For example (in US English layout):
-> 
-> ```
-> {F1=*}{PrintScreen:&}`1234567890-=qwertyuiop[]\asdfghjkl;'zxcvbnm,./
-> ```
-> 
-> Now, the following chords, for example, would work: 
-> 
-> ```
-> *s	My Signature	(F1 + S will output "My Signature")
-> &df	dumbfounded	(Triggered by chord PrintScreen + D + F)
-> ```
-> 
-> Note: The order in which the keys are defined doesn't matter, but characters `{`, `}`, `|`, `+` and `:` are reserved and cannot be used to represent the special keys.
+> **Important**
+> * Assign printable characters only.
+> * Do not use dead keys (keys that do not produce a character until another key is pressed).
+
+## Punctuation and capitalization settings
+
+The lower part of the window controls how ZipChord treats punctuation for the selected layout.
+
+When filling out these fields:
+
+* Do not press Shift or other modifier keys while entering the keys. Even the lists under _If Shift was pressed_ should be entered without pressing Shift. For example, on an English keyboard, to include an exclamation point (`!`), enter `1` under the _If Shift was pressed_ column.
+* Type all characters one after another. Do not separate them with spaces or commas.
+
+- **Remove space before**: Keys that should remove any preceding smart space.
+- **Follow by space**: Keys that should be followed by a smart space when punctuation spacing is enabled.
+- **Capitalize after**: Keys after which the next word should be capitalized when auto-capitalization is enabled.
+- **Other**: Other keys that should be recognized as punctuation.
+
+## Numeric keypad keys
+
+ZipChord includes built-in symbols for the printable numeric keypad keys. These symbols are predefined and are not changed by the keyboard mapping in this window.
+
+Use them directly in [[shortcut dictionaries]] when defining chords or shorthands with numeric keypad keys:
+
+| NumPad key | Symbol |
+|------------|--------|
+| 0          | ⓪      |
+| 1          | ①      |
+| 2          | ②      |
+| 3          | ③      |
+| 4          | ④      |
+| 5          | ⑤      |
+| 6          | ⑥      |
+| 7          | ⑦      |
+| 8          | ⑧      |
+| 9          | ⑨      |
+| +          | ⊕      |
+| -          | ⊖      |
+| *          | ⊗      |
+| /          | ⊘      |
+| .          | ⊙      |
+
 
 ### Read Next
 

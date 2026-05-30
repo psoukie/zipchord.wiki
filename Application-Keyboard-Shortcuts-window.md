@@ -1,25 +1,21 @@
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-app-shortcuts.png" width="440" alt="Application Keyboard Shortcuts window" />
+This page describes a feature from older versions of ZipChord.
 
-To open the **Application Keyboard Shortcuts** window, click on **Customize app shortcuts** in ZipChord's [[tray icon menu]].
+## Application keyboard shortcuts were removed in ZipChord 2.6
 
-You can see the current keyboard shortcuts for the following features:
+ZipChord 2.6 no longer includes a separate **Application Keyboard Shortcuts** window or configurable global application shortcuts.
 
-* Open main ZipChord window
-* Open Add Shortcut window
-* Pause / Resume ZipChord
-* Quit ZipChord
+The old application shortcuts were replaced by the [[command menu]], which opens when you press both Shift keys together.
 
-To add, remove, or modify a keyboard shortcut for any of these features, click in the corresponding edit box. 
+From the command menu, you can:
 
-* To remove a shortcut, press Spacebar or Delete key.
-* To add or change the shortcut, press the keyboard combination you wish to use, such as `Ctrl` + `F1`.
+* open the main ZipChord window
+* add or edit a shortcut
+* toggle chords and shorthands on or off
+* pause or resume ZipChord
+* quit ZipChord
 
-> **Note:** The keyboard shortcut must include at least `Alt` or `Ctrl` key to be accepted. If a key without any modifier is pressed, you will see "CTRL + ALT + " automatically added to your key.
+You can also still access the main window and Add or Edit Shortcut command from the [[tray icon menu]].
 
-For each keyboard shortcut, you have one of two options on how it is detected:
+### Read Next
 
-* **Long press (non-exclusive)**: To activate the shortcut, press and hold the keyboard shortcut for about half a second. When using this option, any application you are currently using that uses the same shortcut will still receive the shortcut also. (So this is best used for keyboard shortcuts that will not have any disruptive effect in the context you will be using it, and you can still use the shortcut for its original functions.)
-
-* **Short press (exclusive)**: To activate the shortcut, just press the keyboard shortcut. With this option, only ZipChord will respond to this keyboard shortcut, and it blocks other applications from receiving the same shortcut.
-
-Press **OK** to save and apply the shortcuts or **Cancel** to cancel the window and any changes.
+[[Command menu]]
