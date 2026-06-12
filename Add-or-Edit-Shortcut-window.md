@@ -24,7 +24,7 @@ You can also use [[chained chords|shortcuts#chained-chords]] for the chord short
 
 ## Editing the Dictionaries
 
-To quickly add multiple entries or change existing entries in the dictionary, you can open the dictionary for [[editing|menu-options#dictionaries]]. Please refer to information about the [[dictionary format|shortcut-dictionaries]] when modifying these files.
+To quickly add multiple entries or change existing entries in the dictionary, you can open the dictionary for [[editing|main-window#dictionaries]]. Please refer to information about the [[dictionary format|shortcut-dictionaries]] when modifying these files.
 
 ### Read Next
 
