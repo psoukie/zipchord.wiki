@@ -11,7 +11,7 @@
 * [[Main ZipChord window|Main Window]]
     * [[Dictionaries|Main Window#dictionaries]]
     * [[Detection|Main-Window#detection]]
-    * [[Hints|Main Window#hints]]
+    * [[Hints|Main Window#show-hints]]
     * [[Output|Main Window#output]]
     * [[About|Main Window#about]]
 * [[Add or Edit Shortcut window]]
