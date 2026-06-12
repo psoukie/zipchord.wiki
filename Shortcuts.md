@@ -12,7 +12,7 @@ This is how we describe that the keys **W** and **O** (the "shortcut") should be
 Shortcuts can be added on the fly while you are typing using the built-in [[Add or Edit Shortcut|How-to-use-ZipChord#adding-new-shortcuts]] feature, or by editing the [[shortcut dictionaries]].
 
 > ### Advanced Note
-> Shortcuts are defined using printable mapping key representations from the selected [[keyboard and language setting]].
+> Shortcuts are defined using printable mapping key representations from the selected [[keyboard and language settings]].
 
 There are two types of shortcuts:
 
@@ -20,9 +20,9 @@ There are two types of shortcuts:
 
 Chords are two or more printable keys that are briefly pressed at the same time and released simultaneously. (The precise sequence in which the keys are pressed a little bit earlier or later does not matter.)
 
-Chording is a very effective way of entering text, but because the combinations of keys have to be [[unique|building-dictionaries#chords]]. Without a complex system (and a suitable physical keyboard), it would be difficult to replace all typing with chords.
+Chording is a very effective way of entering text, but because the combinations of keys have to be [[unique|shortcut-dictionaries#duplicate-entries-in-chord-dictionaries]]. Without a complex system (and a suitable physical keyboard), it would be difficult to replace all typing with chords.
 
-While it is possible to extend or [[build your chord dictionary|building-dictionaries#chords]] to as many entries as you like, thanks to the Zipf's law, you can gain a huge benefit even with a relatively small number of chords.
+While it is possible to extend or build your [[chord dictionary|shortcut-dictionaries#chord-dictionaries]] to as many entries as you like, thanks to the Zipf's law, you can gain a huge benefit even with a relatively small number of chords.
 
 ### Chained Chords
 
@@ -30,7 +30,7 @@ While it is possible to extend or [[build your chord dictionary|building-diction
 
 Chords can be 'chained' with other chords and key presses to produce different text based on the sequence. For example, typing `R` followed by a chord `D`+`F` could produces "recipient", or (as in the animation) a chord `T`+`K` followed by chord `;`+`G` first prints "take" and then changes it to "taking".
 
-See [[chord dictionaries|shortcut-dictionaries#chord-dictionaries]] on how to define the chained chords. The same space-separated definitions can be used in the [[Add or Edit Shortcut|add-shortcut-window#chained-chords]] window.
+See [[chord dictionaries|shortcut-dictionaries#chord-dictionaries]] on how to define the chained chords. The same space-separated definitions can be used in the [[Add or Edit Shortcut|add-or-edit-shortcut-window#chained-chords]] window.
 
 ## Shorthands
 
