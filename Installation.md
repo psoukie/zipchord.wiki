@@ -18,7 +18,7 @@ When you download and run **zipchord.exe** for the first time, it can offer to d
 
 ## Running or compiling the script
 
-If you'd like to run the uncompiled ZipChord script, download all the _.ahk_ files from the `/source` folder in the repository and run the `zipchord.ahk` file using AutoHotkey. 
+If you'd like to run the uncompiled ZipChord script, download the release source archive from the [release page](https://github.com/psoukie/zipchord/releases), extract it anywhere on Windows, install AutoHotkey v1.1, switch the working directory to the extracted `source` folder, and run `zipchord.ahk`.
 
 ## Dictionaries
 

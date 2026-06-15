@@ -18,13 +18,13 @@ See [[Keyboard and language settings]] for details.
 
 ### Chord dictionary
 
-The "Chord dictionary" section shows the currently used dictionary and the number of [[chords|shortcuts#chords]] that it contains. It allows you to select a different dictionary file using the **Open** button, edit its chords directly in default text editor (**Edit** button), and reload a dictionary when you make changes to the chord file directly in an external editor (**Reload** button).
+The "Chord dictionary" section shows the currently used dictionary and the number of [[chords|shortcuts#chords]] that it contains. It allows you to select a different dictionary file using the **Open** button or edit its chords directly in default text editor (**Edit** button). The dictionary is automatically reloaded when you make changes to the chord file and save the file.
 
 Uncheck the box **Use chords** if you do not want the chords to be detected while you type.
 
 ### Shorthand dictionary
 
-The "Shorthand dictionary" section functions identically to the "Chord dictionary" described above but controls the [[shorthands|shortcuts#shorthands]]. You can use the **Open** button to select another dictionary, edit the dictionary (**Edit**), and reload it when you make changes directly in an external editor (**Reload**).
+The "Shorthand dictionary" section functions identically to the "Chord dictionary" described above but controls the [[shorthands|shortcuts#shorthands]]. You can use the **Open** button to select another dictionary or edit the dictionary (**Edit**) in your default text editor. The dictionaries are automatically reloaded when you save the dictionary files.
 
 Uncheck the box **Use shorthands** to disable the shorthands while you type.
 
