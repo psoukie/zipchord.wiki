@@ -35,7 +35,7 @@ Uncheck the box **Use shorthands** to disable the shorthands while you type.
 
 ## Detection
 
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-detection.png" alt="Detection tab of ZipChord" />
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-detection.png" width="400" alt="Detection tab of ZipChord" />
 
 This tab allows you to adjust the chord sensitivity and rules for the chord recognition. The basic idea behind the chords is that there needs to be a short minimum time that the keys are held together before being released (which is set by the "detection delay").
 
@@ -63,7 +63,7 @@ When **Expand shorthands immediately** is enabled, shorthands are expanded witho
 
 ## Display
 
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-display.png" alt="Display tab" />
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-display.png" width="400" alt="Display tab" />
 
 The **Display** tab allows you to tailor what information is displayed, how, and when:
 
@@ -113,7 +113,7 @@ Additional **Hint customization** options appear when you click the **Adjust OSD
 
 ## Output
 
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-output.png" alt="Output tab of ZipChord" />
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-output.png" width="400" alt="Output tab of ZipChord" />
 
 This tab allows you to change the typing and chord behavior to adjust how spaces and capitalization are handled around chords and punctuation.
 
