@@ -20,7 +20,7 @@ You can also turn chord and shorthand recognition on and off on the main [[Dicti
 
 ## Adding New Shortcuts
 
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-add-shortcut.png" alt="ZipChord's Add or Edit Shortcut window" />
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-add-or-edit-shortcut.png" width="400" alt="ZipChord's Add or Edit Shortcut window" />
 
 To create a new shortcut, select the word or text you want to define a shortcut for, open the [[command menu]] by pressing both Shift keys together, and choose **Add or edit shortcut**.
 
