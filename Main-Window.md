@@ -12,7 +12,12 @@ The dictionary tab lets you see and change the current keyboard and language set
 
 ### Keyboard and language
 
-The "Keyboard and language" section lets you select and modify settings for different Windows keyboard layouts and punctuation/capitalization behavior. Select a setting from the drop-down list, or click **Customize** to modify it or create a new one.
+The "Keyboard and language" section shows the keyboard layout currently used by ZipChord.
+
+- When ZipChord is following Windows keyboard layouts automatically, this shows the active Windows keyboard layout.
+- When ZipChord is using a fixed custom layout, it indicates that a fixed layout is used instead.
+
+Click **Customize** to open the Keyboard and language settings window and adjust the keyboard mapping and punctuation/capitalization behavior for the keyboard layouts.
 
 See [[Keyboard and language settings]] for details.
 
