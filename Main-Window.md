@@ -17,19 +17,21 @@ The **Keyboard and language** section shows the profile currently used by ZipCho
 - When ZipChord follows Windows keyboard layouts automatically, it shows the active Windows keyboard layout. Each detected layout has its own keyboard mapping, punctuation behavior, selected dictionaries, and "Use chords" and "Use shorthands" states. Switching the Windows layout will automatically switch all of these settings together.
 - When ZipChord uses a fixed custom layout, it indicates that a fixed layout is in use. The fixed profile—including its dictionaries and enabled states—remains active across Windows keyboard layout changes.
 
+When ZipChord’s settings window is not shown and the keyboard and language profile changes, an on-screen display briefly shows the active keyboard layout together with the chord and shorthand dictionary names. (If either type of shortcut is disabled for that profile, the display indicates that it is off.)
+
 Click **Customize** to open the Keyboard and language settings window and adjust the keyboard mapping and punctuation and capitalization behavior for the profiles.
 
 See [[Keyboard and language settings]] for details.
 
 ### Chord dictionary
 
-The **Chord dictionary** section shows the chord dictionary selected for the current keyboard and language profile and the number of [[chords|shortcuts#chords]] that it contains. Use **Open** to select a different dictionary for this profile, or **Edit** to open its chords in the default text editor. The dictionary is automatically reloaded when you save changes to the file.
+The **Chord dictionary** section shows the chord dictionary selected for the current keyboard and language profile and the number of [[chords|shortcuts#chords]] that it contains. Use **Open** to select a different dictionary for this profile, or **Edit** to open its chords in the default text editor. The Open dialog initially filters for `*.chords.txt` files; select **All files** to open a legacy dictionary. The dictionary is automatically reloaded when you save changes to the file.
 
 Uncheck **Use chords** if you do not want chords to be detected when this profile is active. The dictionary and its enabled state are remembered separately for each automatic layout and for the fixed profile.
 
 ### Shorthand dictionary
 
-The **Shorthand dictionary** section works like the chord dictionary section but controls [[shorthands|shortcuts#shorthands]]. Use **Open** to select a shorthand dictionary for the current profile, or **Edit** to open it in the default text editor. The dictionary is automatically reloaded when you save changes to the file.
+The **Shorthand dictionary** section works like the chord dictionary section but controls [[shorthands|shortcuts#shorthands]]. Use **Open** to select a shorthand dictionary for the current profile, or **Edit** to open it in the default text editor. The Open dialog initially filters for `*.shorthands.txt` files; select **All files** to open a legacy dictionary. The dictionary is automatically reloaded when you save changes to the file.
 
 Uncheck **Use shorthands** to disable shorthand expansion while this profile is active.
 
@@ -42,11 +44,20 @@ Uncheck **Use shorthands** to disable shorthand expansion while this profile is 
 
 <img align="right" src="/psoukie/zipchord/wiki/images/zipchord-detection.png" width="400" alt="Detection tab of ZipChord" />
 
-This tab allows you to adjust the chord sensitivity and rules for the chord recognition. The basic idea behind the chords is that there needs to be a short minimum time that the keys are held together before being released (which is set by the "detection delay").
+This tab lets you adjust chord-recognition sensitivity and related shortcut options.
 
-### Detection delay
+### Chord detection mode
 
-Depending on your regular typing, you might be holding two or more keys pressed at the same time for longer than the threshold that triggers the chord recognition. This can result in some unintended chords being detected and expanded in the course of your regular typing. In that case, you can increase the number (in milliseconds) under the **Detection delay (ms)**.
+Choose one of two chord-detection modes:
+
+- **By minimum held duration** recognizes a chord when its keys overlap for longer than a minimum absolute duration. This is the traditional ZipChord mode.
+- **By relative overlap of keys** recognizes a chord when the keys overlap for at least a selected percentage of their keypress span. This makes detection depend on how much the presses overlap rather than on a fixed amount of time.
+
+### Duration in milliseconds or percentage overlap
+
+The input field changes with the selected mode: it shows **Duration in milliseconds** for minimum-duration detection and **Percentage overlap** for relative-overlap detection. ZipChord remembers the millisecond duration and overlap percentage independently.
+
+If normal typing is accidentally recognized as chords, increase the threshold for the selected mode.
 
 ### Restrict chords while typing
 
@@ -60,7 +71,7 @@ When the **Allow Shift in chords** option is _not_ checked, the Shift key behave
 
 ### Delete mistyped chords
 
-The **Delete mistyped chords** option allows you to automatically remove unrecognized chords. If you are encountering situations where your intended key presses are being deleted, either do not use this option or increase the number of milliseconds under [[Detection delay|main-window#Detection-delay]].
+The **Delete mistyped chords** option allows you to automatically remove unrecognized chords. If intended key presses are being deleted, either turn off this option or increase the threshold for the selected detection-mode.
 
 ### Expand shorthands immediately
 
