@@ -9,7 +9,8 @@ ZipChord's features are centered around making your typing faster and more comfo
 - Customizable [[dictionaries|shortcut-dictionaries]] for chords and shorthands
 - Real-time [[hints|main-window#hints]] about available shortcuts in on-screen display or tooltips
 - Automated [[capitalization and smart spaces|Main-Window#output]] around chords and punctuation
-- Configurable [[keyboard and language settings]]
+- Two chord-detection modes: minimum held duration or relative overlap of keys
+- Automatic switching with the active Windows keyboard layout, including per-layout keyboard mapping, dictionaries, and enabled shortcut states
 - A [[command menu]]
 
 ## [[Privacy]]
