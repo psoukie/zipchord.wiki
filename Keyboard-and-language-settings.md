@@ -1,17 +1,25 @@
 <img align="right" src="/psoukie/zipchord/wiki/images/zipchord-keyboard-and-language.png" alt="Keyboard and language settings in ZipChord" width="600" />
 
-The **Keyboard and language settings** dialog lets you modify how ZipChord maps physical key positions to characters used to represent them in [[shortcut dictionaries]] and how it handles punctuation, smart spaces, and capitalization.
+A ZipChord keyboard and language profile consists of its physical-key mapping, punctuation behavior, selected chord and shorthand dictionaries, and the enabled state of each dictionary. The **Keyboard and language settings** dialog lets you modify the key mapping and punctuation, smart space, and capitalization behavior for these profiles.
+
+Dictionary selection and enabled states are managed on the [[Language tab|Main-Window#language]].
 
 ZipChord supports two modes:
 
-- **Automatically switch with keyboard layout**: ZipChord follows the currently active Windows keyboard layout. Each Windows layout has its own ZipChord keyboard and punctuation settings.
-- **Fixed across keyboard layout changes**: ZipChord always uses one custom fixed layout, even if you switch keyboard layouts in Windows.
+- **Automatically switch with keyboard layout**: ZipChord follows the currently active Windows keyboard layout. Each Windows layout has its own complete profile, including its keyboard mapping, punctuation settings, dictionaries, and "Use chords" and "Use shorthands" states.
+- **Fixed across keyboard layout changes**: In this mode, ZipChord uses one defined custom profile, including its dictionaries and enabled states, even if you switch keyboard layouts in Windows.
 
-The main ZipChord window shows the current keyboard layout and opens this dialog through the **Customize** button.
+The [[Language tab|Main-Window#language]] in the main ZipChord window shows the current profile and its dictionaries, and opens this dialog through the **Customize** button.
 
-In the automatic mode, the group titles show the currently active Windows keyboard layout. If you switch the Windows keyboard layout while this dialog is open, ZipChord switches to the settings for that layout so you can edit them directly. If ZipChord does not yet have settings for that layout, it creates default ones automatically.
+In automatic mode, the group titles show the currently active Windows keyboard layout. If you switch the Windows keyboard layout while this dialog is open, ZipChord switches to the profile for that layout so you can edit it directly. If ZipChord does not yet have a profile for that layout, it creates one automatically by detecting its keyboard layout and inheriting the currently active dictionary selections and enabled states.
 
-In the fixed mode, ZipChord stores one separate custom layout and keeps using it across Windows keyboard layout changes.
+In fixed mode, ZipChord stores one separate custom profile and keeps using it across Windows keyboard layout changes.
+
+## Dictionaries and enabled states
+
+The chord dictionary, shorthand dictionary, "Use chords," and "Use shorthands" settings belong to the current keyboard and language profile. Manage them on the main window’s [[Language tab|Main-Window#language]].
+
+In automatic mode, changing the Windows keyboard layout loads the dictionaries and enabled states previously selected for that layout. In fixed mode, the fixed profile’s dictionaries and enabled states remain active when the Windows layout changes.
 
 ## Keyboard mapping
 
@@ -44,9 +52,9 @@ Use **Apply** to save the current changes without closing the window. Use **OK**
 
 ## Configurations
 
-When you use [[Configurations and automated switching]], configuration files store their own keyboard and language settings only when the configuration uses the fixed custom layout.
+When you use [[Configurations and automated switching]], a configuration stores its own complete keyboard and language profile (including dictionaries and enabled states) only when it uses the fixed custom layout.
 
-If a configuration is not using the fixed custom layout, it follows the normal Windows-layout-based settings from your main ZipChord setup.
+A configuration using automatic layout switching follows the normal shared profile for the active Windows keyboard layout, including that profile’s dictionaries and enabled states.
 
 ## Numeric keypad keys
 

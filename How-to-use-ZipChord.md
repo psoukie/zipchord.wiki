@@ -16,7 +16,7 @@ To improve the experience, ZipChord uses smart spaces to add (or dynamically rem
 
 You can also look through the [[dictionaries|shortcut-dictionaries]] to get a sense of how the default dictionaries work.
 
-You can also turn chord and shorthand recognition on and off on the main [[Dictionaries tab|Main Window#dictionaries]] or using the [[command menu]].
+You can also turn chord and shorthand recognition on and off on the main [[Language tab|Main Window#language]] or through the [[command menu]]. The enabled states are associated with the current keyboard and language profile.
 
 ## Adding New Shortcuts
 

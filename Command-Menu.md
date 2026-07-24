@@ -6,8 +6,8 @@ The command menu can be used to:
 
 - Open the main ZipChord window
 - Add or edit a shortcut for selected text
-- Turn chords on or off
-- Turn shorthands on or off
+- Turn chords on or off for the current keyboard and language profile
+- Turn shorthands on or off for the current keyboard and language profile
 - Pause or resume ZipChord
 - Quit ZipChord
 

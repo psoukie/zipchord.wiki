@@ -4,7 +4,7 @@ The "Add or Edit Shortcut" window can be opened in two ways:
 * By pressing both Shift keys together to open the [[command menu]] and selecting **Add or edit shortcut**.
 * By right-clicking on ZipChord's [[tray icon menu]] and selecting the **Add or edit shortcut** command.
 
-If some text was selected when you open the Add or Edit Shortcut window, the selected text (without any surrounding spaces) will be entered into the "Expanded text" box. And if there are any predefined shortcuts for this text in the open dictionaries, they will be shown in the Chord and/or Shorthand text box below.
+If some text was selected when you open the Add or Edit Shortcut window, the selected text (without any surrounding spaces) will be entered into the "Expanded text" box. If the current dictionaries contain shortcuts for this text, they will be shown in the Chord and/or Shorthand text box below.
 
 > **Note**
 >
@@ -16,7 +16,7 @@ If no text was selected when you use the Add or Edit Shortcut command, you can t
 
 Next, type the individual keys (without pressing Shift, dead keys or other modifier keys) into the Chord or Shorthand text box and click the corresponding **Save** button (or just press Enter).
 
-Unless there is a conflict with an existing shortcut, your entry will be saved into the relevant dictionary, the window will close, and you can start using the new shortcut.
+Unless there is a conflict with an existing shortcut, your entry will be saved into the relevant active dictionary, the window will close, and you can start using the new shortcut.
 
 ### Chained Chords
 
@@ -24,7 +24,7 @@ You can also use [[chained chords|shortcuts#chained-chords]] for the chord short
 
 ## Editing the Dictionaries
 
-To quickly add multiple entries or change existing entries in the dictionary, you can open the dictionary for [[editing|main-window#dictionaries]]. Please refer to information about the [[dictionary format|shortcut-dictionaries]] when modifying these files.
+To quickly add multiple entries or change existing entries, open the dictionary for [[editing|Main-Window#language]]. Please refer to information about the [[dictionary format|shortcut-dictionaries]] when modifying these files.
 
 ### Read Next
 

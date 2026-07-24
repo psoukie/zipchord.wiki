@@ -2,7 +2,7 @@ When you right click the ZipChord icon in Windows tray, it gives you access to t
 
 * **Open ZipChord** to re-open ZipChord's [[main window]]. (You can also left click the icon to open the menu.)
 
-* **Add or Edit Shortcut** to open the [[Add or Edit Shortcut window]] for adding words (which can be selected first) into the chord and shorthand dictionaries. 
+* **Add or Edit Shortcut** to open the [[Add or Edit Shortcut window]] and add a new shortcut for the selected text (or a custom entry) into the chord and shorthand dictionaries.
 
 * **Add or Edit Shortcut** is also available from the [[command menu]], which opens when you press both Shift keys together.
 

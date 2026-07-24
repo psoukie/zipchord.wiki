@@ -9,7 +9,7 @@
 ### User Interface Reference
 
 * [[Main ZipChord window|Main Window]]
-    * [[Dictionaries|Main Window#dictionaries]]
+    * [[Language|Main Window#language]]
     * [[Detection|Main-Window#detection]]
     * [[Hints|Main Window#show-hints]]
     * [[Output|Main Window#output]]
@@ -29,6 +29,5 @@
 ### Additional features
 
 * [[Configurations and automated switching]]
-* [[Key Visualization window]]
 * [[Test Automation Console]]
 <br>

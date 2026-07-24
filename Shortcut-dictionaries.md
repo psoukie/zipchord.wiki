@@ -1,8 +1,9 @@
-ZipChord uses separate text files with dictionaries of entries for [[chords|shortcuts#chords]] or [[shorthands|shortcuts#shorthands]] and their corresponding full expanded words. ZipChord remembers and reopens the last used dictionaries.
+ZipChord uses text file dictionaries to define [[chords|shortcuts#chords]] and [[shorthands|shortcuts#shorthands]] and their corresponding expanded text entries. ZipChord remembers the selected chord and shorthand dictionaries for the corresponding keyboard layouts and whether each one is enabled.
 
 > **Notes**
 > * When you run ZipChord for the first time, it will use installed dictionaries or will create empty default dictionaries.
-> * If the last used dictionary isn't available, ZipChord will look for a `*.chords.txt` or `*.shorthands.txt` file in the dictionary folder, or create a new chords.txt or shorthands.txt file.
+> * New keyboard-layout inherit the dictionaries and enabled states from the active profile until you change them.
+> * Select dictionaries and enable or disable them on the main window’s [[Language tab|Main-Window#language]].
 
 Shortcut dictionaries are Tab-separated text files which define each chord or shorthand on a separate line (or row). Each entry is defined as follows:
 

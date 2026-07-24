@@ -4,38 +4,38 @@ To open the main ZipChord window, click the _ZipChord_ icon in the Windows tray,
 
 > **Note:** Except for opening and reloading the dictionaries, the changes you make on the tabs of this window do not take effect until you click the **Apply** or **OK** button.
 
-## Dictionaries
+## Language
 
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-dictionaries.png" alt="Dictionaries tab of ZipChord" width="400" />
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-dictionaries.png" alt="Language tab of ZipChord" width="400" />
 
-The dictionary tab lets you see and change the current keyboard and language settings and chord and shorthand dictionaries. It also lets you individually enable and disable the use of chords and shorthands.
+The **Language** tab shows the current keyboard and language profile and lets you select its chord and shorthand dictionaries. It also lets you enable or disable chords and shorthands independently for that profile.
 
 ### Keyboard and language
 
-The "Keyboard and language" section shows the keyboard layout currently used by ZipChord.
+The **Keyboard and language** section shows the profile currently used by ZipChord.
 
-- When ZipChord is following Windows keyboard layouts automatically, this shows the active Windows keyboard layout.
-- When ZipChord is using a fixed custom layout, it indicates that a fixed layout is used instead.
+- When ZipChord follows Windows keyboard layouts automatically, it shows the active Windows keyboard layout. Each detected layout has its own keyboard mapping, punctuation behavior, selected dictionaries, and "Use chords" and "Use shorthands" states. Switching the Windows layout will automatically switch all of these settings together.
+- When ZipChord uses a fixed custom layout, it indicates that a fixed layout is in use. The fixed profile—including its dictionaries and enabled states—remains active across Windows keyboard layout changes.
 
-Click **Customize** to open the Keyboard and language settings window and adjust the keyboard mapping and punctuation/capitalization behavior for the keyboard layouts.
+Click **Customize** to open the Keyboard and language settings window and adjust the keyboard mapping and punctuation and capitalization behavior for the profiles.
 
 See [[Keyboard and language settings]] for details.
 
 ### Chord dictionary
 
-The "Chord dictionary" section shows the currently used dictionary and the number of [[chords|shortcuts#chords]] that it contains. It allows you to select a different dictionary file using the **Open** button or edit its chords directly in default text editor (**Edit** button). The dictionary is automatically reloaded when you make changes to the chord file and save the file.
+The **Chord dictionary** section shows the chord dictionary selected for the current keyboard and language profile and the number of [[chords|shortcuts#chords]] that it contains. Use **Open** to select a different dictionary for this profile, or **Edit** to open its chords in the default text editor. The dictionary is automatically reloaded when you save changes to the file.
 
-Uncheck the box **Use chords** if you do not want the chords to be detected while you type.
+Uncheck **Use chords** if you do not want chords to be detected when this profile is active. The dictionary and its enabled state are remembered separately for each automatic layout and for the fixed profile.
 
 ### Shorthand dictionary
 
-The "Shorthand dictionary" section functions identically to the "Chord dictionary" described above but controls the [[shorthands|shortcuts#shorthands]]. You can use the **Open** button to select another dictionary or edit the dictionary (**Edit**) in your default text editor. The dictionaries are automatically reloaded when you save the dictionary files.
+The **Shorthand dictionary** section works like the chord dictionary section but controls [[shorthands|shortcuts#shorthands]]. Use **Open** to select a shorthand dictionary for the current profile, or **Edit** to open it in the default text editor. The dictionary is automatically reloaded when you save changes to the file.
 
-Uncheck the box **Use shorthands** to disable the shorthands while you type.
+Uncheck **Use shorthands** to disable shorthand expansion while this profile is active.
 
 > **Notes**
 > * See [[Shortcut dictionaries]] for more details about the format of chord and shorthand dictionary files and advanced features.
-> * When you Add or Edit Shortcuts by using **Add or edit shortcut** from the [[command menu]], the new shortcut is added directly into the relevant dictionary, and you do not need to open the menu to edit or reload it.
+> * When you use **Add or edit shortcut** from the [[command menu]], the new shortcut is added directly to the active dictionary. You do not need to open the main ZipChord window to edit or reload it.
 > * Even though the interface for chords and shorthands is identical, their dictionaries are not interchangeable because the same key cannot be used more than once in a chord.
 
 ## Detection
