@@ -1,15 +1,13 @@
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-keyboard-and-language.png" alt="Keyboard and language settings in ZipChord" width="600" />
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-keyboard-and-language.png" alt="Keyboard and language settings in ZipChord" width="550" />
 
-A ZipChord keyboard and language profile consists of its physical-key mapping, punctuation behavior, selected chord and shorthand dictionaries, and the enabled state of each dictionary. The **Keyboard and language settings** dialog lets you modify the key mapping and punctuation, smart space, and capitalization behavior for these profiles.
+ZipChord maintains keyboard and language profiles that include mapping of keys, punctuation behavior, and the selected chord and shorthand dictionaries and their enabled state. The **Keyboard and language settings** dialog lets you modify the mapping of key symbols to physical keys as well as punctuation, smart space, and capitalization behavior for these profiles.
 
-Dictionary selection and enabled states are managed on the [[Language tab|Main-Window#language]].
+To open this dialog, click the the **Customize** button on the [[Language tab|Main-Window#language]] in the main ZipChord window.
 
 ZipChord supports two modes:
 
 - **Automatically switch with keyboard layout**: ZipChord follows the currently active Windows keyboard layout. Each Windows layout has its own complete profile, including its keyboard mapping, punctuation settings, dictionaries, and "Use chords" and "Use shorthands" states.
 - **Fixed across keyboard layout changes**: In this mode, ZipChord uses one defined custom profile, including its dictionaries and enabled states, even if you switch keyboard layouts in Windows.
-
-The [[Language tab|Main-Window#language]] in the main ZipChord window shows the current profile and its dictionaries, and opens this dialog through the **Customize** button.
 
 In automatic mode, the group titles show the currently active Windows keyboard layout. If you switch the Windows keyboard layout while this dialog is open, ZipChord switches to the profile for that layout so you can edit it directly. If ZipChord does not yet have a profile for that layout, it creates one automatically by detecting its keyboard layout and inheriting the currently active dictionary selections and enabled states.
 
@@ -23,16 +21,15 @@ In automatic mode, changing the Windows keyboard layout loads the dictionaries a
 
 ## Keyboard mapping
 
-The keyboard area shows the physical key mapping that ZipChord uses for shortcuts. Each button represents one physical key. The label on the button is the character assigned to that physical key for the currently shown layout.
+The keyboard area shows the physical key mapping that ZipChord uses for defining shortcuts in dictionaries. Each button represents one physical key. The label on the button is the symbol assigned to that physical key for the currently shown layout.
 
-- Click a key button to assign a different character to that physical key.
+- Click a key button to assign a different key symbol to that physical key.
 - Click **Auto-detect** to fill the keyboard mapping from the currently active Windows keyboard layout.
 - In the automatic mode, ZipChord keeps separate settings for each Windows keyboard layout you use.
 - In the fixed mode, the edited mapping becomes your one custom layout used everywhere.
 
-> **Important**
-> * Assign printable characters only.
-> * Do not use dead keys (keys that do not produce a character until another key is pressed).
+> **Important**  
+> ZipChord currently does not support dead keys (keys that do not produce a character until another key is pressed). Do not assign any key symbols to dead keys in your keyboard layout.
 
 ## Punctuation and capitalization settings
 
@@ -47,6 +44,7 @@ When filling out these fields:
 - **Follow by a space**: Keys that should be followed by a smart space when punctuation spacing is enabled.
 - **Capitalize after**: Keys after which the next word should be capitalized when auto-capitalization is enabled.
 - **Other**: Other keys that should be recognized as punctuation.
+- **Numerals**: Keys that produce numerals. (This is used to remove smart spaces in numbers with punctuation for decimals etc.)
 
 Use **Apply** to save the current changes without closing the window. Use **OK** to save and close it. Closing the window without Apply or OK discards unsaved changes.
 

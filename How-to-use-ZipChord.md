@@ -41,8 +41,8 @@ To define the shortcut, type the individual keys (without Shift) into the Chord 
 * To define a new chord or shorthand, select the target word(s) first if needed, then open the [[command menu]] and choose **Add or edit shortcut**.
 
 > **Tips**
-> * Outside of using automatic capitalization and pressing Shift together with chords, you can also capitalize the following chord by pressing and releasing Shift before using the chord.
-> * Shorthands are ignored right after you move a caret to a new place to avoid unexpected words being printed out. Briefly pressing Shift also enables the shorthand recognition (without automatically capitalizing the word). 
+> * To capitalize chords, you can use ZipChord's automatic capitalization, press Shift together with the chord, or you can also capitalize the following chord by pressing and releasing Shift before pressing the chord.
+> * When you move the caret to a new place with mouse or arrows, the first typed shorthand is ignored to avoid unexpected words being printed out. Briefly pressing Shift enables the shorthand recognition (without automatically capitalizing the word).
 
 ### Read Next
 

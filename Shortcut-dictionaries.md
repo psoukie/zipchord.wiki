@@ -7,17 +7,17 @@ ZipChord uses text file dictionaries to define [[chords|shortcuts#chords]] and [
 
 Shortcut dictionaries are Tab-separated text files which define each chord or shorthand on a separate line (or row). Each entry is defined as follows:
 
-* Lowercase keys that form the chord or shorthand.
+* A sequence of key symbols (which map to the physical keys in the [[Keyboard and language settings]] window) that form the chord or shorthand.
 * A Tab character which separates the shortcut from the second column.
 * The expanded word or phrase that the shortcut produces.
 * And optionally a second Tab character followed by a comment in the third column.
 
 >**Notes:**
-> * In chord definitions, the order of the keys within a chord does not matter.
+> * In chord definitions, the order of the key symbols within a chord does not matter.
 > * To use Spacebar as part of a chord or a shorthand, use the space (` `) in the shortcut definition.
 > * Note that blank lines (rows) and lines without a Tab are ignored so they can be used as comments.
 > * The expanded text should be lowercase, unless it should be always expanded with the capitalization.
-> * To separate the columns in the shortcut dictionary, you need to use the Tab character.
+> * Use Tab as the column separator in shortcut dictionaries.
 
 ## Chord dictionaries
 
