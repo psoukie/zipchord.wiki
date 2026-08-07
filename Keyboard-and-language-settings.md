@@ -24,7 +24,7 @@ In automatic mode, changing the Windows keyboard layout loads the dictionaries a
 The keyboard area shows the physical key mapping that ZipChord uses for defining shortcuts in dictionaries. Each button represents one physical key. The label on the button is the symbol assigned to that physical key for the currently shown layout.
 
 - Click a key button to assign a different key symbol to that physical key.
-- Click **Auto-detect** to fill the keyboard mapping from the currently active Windows keyboard layout.
+- Click **Auto-detect mapping** to fill the keyboard mapping from the currently active Windows keyboard layout.
 - In the automatic mode, ZipChord keeps separate settings for each Windows keyboard layout you use.
 - In the fixed mode, the edited mapping becomes your one custom layout used everywhere.
 
@@ -33,18 +33,18 @@ The keyboard area shows the physical key mapping that ZipChord uses for defining
 
 ## Punctuation and capitalization settings
 
-The lower part of the window controls how ZipChord treats punctuation for the currently shown layout. Note that these settings are not automatically detected. 
+The lower part of the window controls how ZipChord treats punctuation for the currently shown layout. These settings contain the characters produced by the layout, regardless of which physical keys or Shift state produce them. For example, enter `!` directly rather than the unshifted symbol of its physical key.
 
-When filling out these fields:
+Type the characters one after another without separators. Note that these settings are not changed by **Auto-detect mapping**.
 
-* Do not press Shift or other modifier keys while entering the keys. Even the lists under _If Shift was pressed_ should be entered without pressing Shift. For example, on an English keyboard, to include an exclamation point (`!`), enter `1` under the _If Shift was pressed_ column.
-* Type all characters one after another. Do not separate them with spaces or commas.
+The functionality of the individual categories is as follows:
 
-- **Remove space before**: Keys that should remove any preceding smart space.
-- **Follow by a space**: Keys that should be followed by a smart space when punctuation spacing is enabled.
-- **Capitalize after**: Keys after which the next word should be capitalized when auto-capitalization is enabled.
-- **Other**: Other keys that should be recognized as punctuation.
-- **Numerals**: Keys that produce numerals. (This is used to remove smart spaces in numbers with punctuation for decimals etc.)
+- **Remove smart spaces before**: Characters that should remove any preceding smart space.
+- **Add smart spaces after**: Characters that should be followed by a smart space when punctuation spacing is enabled.
+- **Capitalize after**: Characters after which the next word should be capitalized when auto-capitalization is enabled.
+- **Other punctuation**: Other characters that should be recognized as punctuation.
+
+ZipChord recognizes the digits `0` through `9` automatically, including on keyboard layouts where they require Shift.
 
 Use **Apply** to save the current changes without closing the window. Use **OK** to save and close it. Closing the window without Apply or OK discards unsaved changes.
 

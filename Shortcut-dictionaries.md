@@ -60,10 +60,6 @@ Keys that activate a chord can only consist of alphanumerical keys and normally 
 
 Spacebar can be included in chords. Simply type a space in the chord, e.g. "` w`" (a space and lower-case w) to represent **`Spacebar`**+**`W`**). The order of where you place the space within a chord does not matter: '`w `' and '` w`' are equivalent.
 
-### Shift
-
-The Shift key can optionally be used as part of chords. If this feature is enabled ("Allow Shift in chords" on the [[Detection|main-window#detection]] tab), use the character `+` (plus) to represent Shift when defining chords within the app or directly in the dictionary file.
-
 ### Affixes
 
 The words entered using a chord can include the following special features:

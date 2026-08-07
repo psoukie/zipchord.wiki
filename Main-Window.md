@@ -63,12 +63,6 @@ If normal typing is accidentally recognized as chords, increase the threshold fo
 
 When the **Restrict chords while typing** option is on, the keyboard is restricted to normal typing and ignores chords, unless the chord is preceded by a space, another chord, permitted punctuation or by moving the cursor. Note that chords defined as suffixes (see the section [[Special characters|Shortcut-dictionaries#special-characters]]) will still be recognized in this mode.
 
-### Allow Shift in chords
-
-When the **Allow Shift in chords** option is _not_ checked, the Shift key behaves normally; i.e. when pressed together with a defined chord, it capitalizes the word associated with that chord. By checking this box, this standard functionality is replaced with the ability to define chords that use Shift as a key in the chord. (When checked, it makes Shift operate like other standard alphanumerical keys and spacebar.)
-
-> Note: See [[Shift under Special Uses|Shortcut-dictionaries#shift]] on how to represent Shift in chords.
-
 ### Delete mistyped chords
 
 The **Delete mistyped chords** option allows you to automatically remove unrecognized chords. If intended key presses are being deleted, either turn off this option or increase the threshold for the selected detection-mode.
