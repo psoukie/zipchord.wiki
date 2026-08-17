@@ -1,30 +1,43 @@
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-add-or-edit-shortcut.png" alt="ZipChord's Add or Edit Shortcut window" width="400" />
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-assign-shortcuts.png" alt="ZipChord's Assign Shortcuts window" width="400" />
 
-The "Add or Edit Shortcut" window can be opened in two ways:
-* By pressing both Shift keys together to open the [[command menu]] and selecting **Add or edit shortcut**.
-* By right-clicking on ZipChord's [[tray icon menu]] and selecting the **Add or edit shortcut** command.
+The **Assign Shortcuts** window lets you view, add, change, or remove the chord and shorthand assigned to specific output text in the active dictionaries.
 
-If some text was selected when you open the Add or Edit Shortcut window, the selected text (without any surrounding spaces) will be entered into the "Expanded text" box. If the current dictionaries contain shortcuts for this text, they will be shown in the Chord and/or Shorthand text box below.
+You can open the window in two ways:
 
-> **Note**
->
-> Currently, it is not possible to change existing shortcuts from this dialog.
+* Press both Shift keys together to open the [[command menu]], then select **Assign shortcuts**.
+* Right-click ZipChord's [[tray icon menu]], then select **Assign shortcuts**.
 
-## Creating a New Shortcut
+If text is selected when you open the window, ZipChord copies the selection—without surrounding spaces—into the **Output text** box. Otherwise, you can enter the desired output text manually. You can also enter [[special keys|shortcut-dictionaries#Special-Keys-in-Expanded-Text]] as part of the output text.
 
-If no text was selected when you use the Add or Edit Shortcut command, you can type in the desired expanded text manually. If text was selected (and pre-populated), you will also see an **Adjust** button next to this box. Clicking this button will let you tweak the Expanded Text by clicking on the **Adjust** button. This can be useful when you want to [[use special keys|shortcut-dictionaries#Special-Keys-in-Expanded-Text]] as part of the expanded text.
+Changing the output text switches the window to the shortcuts assigned to that text. (This does not rename or otherwise change the output text of an existing dictionary entry.)
 
-Next, type the individual keys (without pressing Shift, dead keys or other modifier keys) into the Chord or Shorthand text box and click the corresponding **Save** button (or just press Enter).
+The **Chord** and **Shorthand** sections show the shortcut currently assigned to the output text in the two active dictionaries. If none is assigned, the section indicates that you can add one. In the screenshot, a new chord is being defined while the existing shorthand remains assigned.
 
-Unless there is a conflict with an existing shortcut, your entry will be saved into the relevant active dictionary, the window will close, and you can start using the new shortcut.
+### Adding a Shortcut
+
+Enter a new shortcut in the appropriate **Chord** or **Shorthand** box, then select **Add** or press Enter. Type the shortcut using the key symbols from the active [[keyboard and language settings]], without Shift, dead keys, or other modifier keys.
+
+ZipChord indicates if the shortcut is valid and is not already assigned to other output text. If so, the shortcut can be added to the active dictionary and can be used immediately.
+
+### Changing or Removing a Shortcut
+
+To replace an assigned shortcut, edit it and select **Change** or press Enter. This changes the shortcut while keeping it assigned to the same output text.
+
+Select **Remove** to delete the displayed chord or shorthand assignment from its active dictionary. The other type of shortcut is not affected.
+
+### Shortcut Validation
+
+When ZipChord's compiled library is available, shortcut conflicts and other problems are shown below the shortcut as you type. Otherwise, ZipChord performs the same checks when you select **Add** or **Change**.
 
 ### Chained Chords
 
-You can also use [[chained chords|shortcuts#chained-chords]] for the chord shortcut. In that case, separate individual chords and key presses with spaces. (See examples under [[chord dictionaries|shortcut-dictionaries#chord-dictionaries]].)
+You can assign [[chained chords|shortcuts#chained-chords]] by separating their individual chords or key presses with `|` (pipe) characters. For example, `ab|c|de` defines a three-part chain. A chained shortcut must end with a chord of at least two keys.
+
+See [[chord dictionaries|shortcut-dictionaries#chord-dictionaries]] for more examples and details.
 
 ## Editing the Dictionaries
 
-To quickly add multiple entries or change existing entries, open the dictionary for [[editing|Main-Window#language]]. Please refer to information about the [[dictionary format|shortcut-dictionaries]] when modifying these files.
+For bulk changes, or to change the output text of an existing entry, open the relevant dictionary for [[editing|Main-Window#language]]. Refer to [[shortcut dictionaries]] for details about the dictionary format.
 
 ### Read Next
 
