@@ -9,7 +9,7 @@ wo	without
 
 This is how we describe that the keys **W** and **O** (the "shortcut") should be replaced with the expanded text "without".
 
-Shortcuts can be added on the fly while you are typing using the built-in [[Add or Edit Shortcut|How-to-use-ZipChord#adding-new-shortcuts]] feature, or by editing the [[shortcut dictionaries]].
+Shortcuts can be added on the fly while you are typing using the built-in [[Assign Shortcuts|How-to-use-ZipChord#adding-new-shortcuts]] feature, or by editing the [[shortcut dictionaries]].
 
 > ### Advanced Note
 > Shortcuts are defined using printable mapping key representations from the selected [[keyboard and language settings]].
@@ -30,7 +30,7 @@ While it is possible to extend or build your [[chord dictionary|shortcut-diction
 
 Chords can be 'chained' with other chords and key presses to produce different text based on the sequence. For example, typing `R` followed by a chord `D`+`F` could produces "recipient", or (as in the animation) a chord `T`+`K` followed by chord `;`+`G` first prints "take" and then changes it to "taking".
 
-See [[chord dictionaries|shortcut-dictionaries#chord-dictionaries]] on how to define the chained chords. The same space-separated definitions can be used in the [[Add or Edit Shortcut|add-or-edit-shortcut-window#chained-chords]] window.
+See [[chord dictionaries|shortcut-dictionaries#chord-dictionaries]] on how to define the chained chords. The same space-separated definitions can be used in the [[Assign Shortcuts|assign-shortcuts-window#chained-chords]] window.
 
 ## Shorthands
 

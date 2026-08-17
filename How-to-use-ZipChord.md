@@ -20,17 +20,17 @@ You can also turn chord and shorthand recognition on and off on the main [[Langu
 
 ## Adding New Shortcuts
 
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-add-or-edit-shortcut.png" width="400" alt="ZipChord's Add or Edit Shortcut window" />
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-assign-shortcuts.png" width="400" alt="ZipChord's Assign Shortcuts window" />
 
-To create a new shortcut, select the word or text you want to define a shortcut for, open the [[command menu]] by pressing both Shift keys together, and choose **Add or edit shortcut**.
+To create a new shortcut, select the word or text you want to define a shortcut for, open the [[command menu]] by pressing both Shift keys together, and choose **Assign Shortcuts**.
 
 This also lets you see any existing shortcuts for the selected text.
 
 To define the shortcut, type the individual keys (without Shift) into the Chord or Shorthand text box and click the corresponding **Save** button or press Enter. Your new shortcut will be ready to use straight away.
 
 > **Tips**
-> * You can open the Add or Edit Shortcut window without any text selected and fill out the expanded text yourself.
-> * See [[Add or Edit Shortcut window]] for more details and additional tips about adding shortcuts.
+> * You can open the Assign Shortcuts window without any text selected and fill out the expanded text yourself.
+> * See [[Assign Shortcuts window]] for more details and additional tips about adding shortcuts.
 
 ## Summary
 
@@ -38,7 +38,7 @@ To define the shortcut, type the individual keys (without Shift) into the Chord 
 
 * [[Shorthands|shortcuts#shorthands]] are entered normally like standalone words, and when you complete the shorthand by pressing a space or punctuation, it gets expanded to its full word.
 
-* To define a new chord or shorthand, select the target word(s) first if needed, then open the [[command menu]] and choose **Add or edit shortcut**.
+* To define a new chord or shorthand, select the target word(s) first if needed, then open the [[command menu]] and choose **Assign Shortcuts**.
 
 > **Tips**
 > * To capitalize chords, you can use ZipChord's automatic capitalization, press Shift together with the chord, or you can also capitalize the following chord by pressing and releasing Shift before pressing the chord.

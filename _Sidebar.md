@@ -14,7 +14,7 @@
     * [[Hints|Main Window#show-hints]]
     * [[Output|Main Window#output]]
     * [[About|Main Window#about]]
-* [[Add or Edit Shortcut window]]
+* [[Assign Shortcuts window]]
 * [[Tray icon menu]]
 * [[Command menu]]
 * [[Keyboard and language settings]]

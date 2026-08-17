@@ -5,7 +5,7 @@ To open it, press both **Shift** keys together.
 The command menu can be used to:
 
 - Open the main ZipChord window
-- Add or edit a shortcut for selected text
+- Add, edit, or delete defined shortcuts
 - Turn chords on or off for the current keyboard and language profile
 - Turn shorthands on or off for the current keyboard and language profile
 - Pause or resume ZipChord

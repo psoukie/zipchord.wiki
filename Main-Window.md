@@ -37,7 +37,7 @@ Uncheck **Use shorthands** to disable shorthand expansion while this profile is 
 
 > **Notes**
 > * See [[Shortcut dictionaries]] for more details about the format of chord and shorthand dictionary files and advanced features.
-> * When you use **Add or edit shortcut** from the [[command menu]], the new shortcut is added directly to the active dictionary. You do not need to open the main ZipChord window to edit or reload it.
+> * When you use **Assign Shortcuts** from the [[command menu]], the new shortcut is added directly to the active dictionary. You do not need to open the main ZipChord window to edit or reload it.
 > * Even though the interface for chords and shorthands is identical, their dictionaries are not interchangeable because the same key cannot be used more than once in a chord.
 
 ## Detection
@@ -155,4 +155,4 @@ When this option is selected, ZipChord checks for a newer released version on Gi
 
 ### Read Next
 
-[[Add or Edit Shortcut window]]
+[[Assign Shortcuts window]]

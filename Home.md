@@ -31,7 +31,7 @@ Basics of [[using ZipChord|How to use ZipChord]].
 
 The documentation and help for ZipChord covers the following topics:
    * [[ZipChord main window tabs|Main Window]]
-   * [[Add or Edit Shortcut window]]
+   * [[Assign Shortcuts window]]
    * [[Tray icon menu]]
    * [[Command menu]]
    * [[Keyboard and language settings]]
