@@ -1,4 +1,4 @@
-ZipChord uses text file dictionaries to define [[chords|shortcuts#chords]] and [[shorthands|shortcuts#shorthands]] and their corresponding expanded text entries. ZipChord remembers the selected chord and shorthand dictionaries for the corresponding keyboard layouts and whether each one is enabled.
+ZipChord uses text file dictionaries to define [[chords|shortcuts#chords]] and [[shorthands|shortcuts#shorthands]] together with their corresponding text entries. ZipChord remembers the selected chord and shorthand dictionaries for the corresponding keyboard layouts and whether each one is enabled.
 
 > **Notes**
 > * When you run ZipChord for the first time, it will use installed dictionaries or will create empty default dictionaries.
@@ -9,14 +9,14 @@ Shortcut dictionaries are Tab-separated text files which define each chord or sh
 
 * A sequence of key symbols (which map to the physical keys in the [[Keyboard and language settings]] window) that form the chord or shorthand.
 * A Tab character which separates the shortcut from the second column.
-* The expanded word or phrase that the shortcut produces.
+* The word or phrase that the shortcut produces.
 * And optionally a second Tab character followed by a comment in the third column.
 
 >**Notes:**
 > * In chord definitions, the order of the key symbols within a chord does not matter.
 > * To use Spacebar as part of a chord or a shorthand, use the space (` `) in the shortcut definition.
 > * Note that blank lines (rows) and lines without a Tab are ignored so they can be used as comments.
-> * The expanded text should be lowercase, unless it should be always expanded with the capitalization.
+> * The output text should be lowercase, unless it should always use that capitalization.
 > * Use Tab as the column separator in shortcut dictionaries.
 
 ## Chord dictionaries
@@ -54,7 +54,7 @@ For the dictionary files to work correctly, the files need to be saved in UTF-8 
 
 ## Special keys and use cases
 
-Keys that activate a chord can only consist of alphanumerical keys and normally result in an expanded text that consists of one or more full words.  But there are some special cases and keys that deserve a mention:
+Keys that activate a chord can only consist of alphanumerical keys and normally produce text that consists of one or more full words. But there are some special cases and keys that deserve a mention:
 
 ### Spacebar
 
@@ -71,7 +71,7 @@ Note that chord detection works for suffixes and all chords will also be detecte
 
 ### Auto-capitalization of the following text
 
-To force auto capitalization of the following text (in keeping with your settings for capitalizing shortcuts or all typed text), end the expansion with the `^` (caret) symbol. Example:
+To force auto capitalization of the following text (in keeping with your settings for capitalizing shortcuts or all typed text), end the output text with the `^` (caret) symbol. Example:
 
 ```
 tst	"This is a test."^
@@ -79,13 +79,13 @@ tst	"This is a test."^
 
 Note: If you are combining the capitalization (`^`) with a prefix (`~`) markers in the same chord, their order does not matter.
 
-### Special Keys in Expanded Text
+### Special Keys in Text
 
-Non-alphanumeric keys can be entered in the expanded text using expressions in curly braces: `{Left}`, `{Right}`, `{Up}`, `{Down}`, `{Tab}`, `{Backspace}`, and `{Enter}`.
+Non-alphanumeric keys can be entered in the text using expressions in curly braces: `{Left}`, `{Right}`, `{Up}`, `{Down}`, `{Tab}`, `{Backspace}`, and `{Enter}`.
 
-To print curly braces, use `{{}` and `{}}` in the expanded text. To print `~` at the start or end of the expansion, use `{~}`; to print `^` at the end of an expansion, use `{^}`.
+To print curly braces, use `{{}` and `{}}` in the text. To print `~` at the start or end of the text, use `{~}`; to print `^` at the end of the text, use `{^}`.
 
-When using these special keys, the expanded text is interpreted using AutoHotkey's syntax for modifiers and special keys.
+When using these special keys, the text is interpreted using AutoHotkey's syntax for modifiers and special keys.
 
 ### Numeric keypad keys
 
@@ -97,7 +97,9 @@ Use these symbols directly in chord and shorthand definitions when you want to r
 
 ### Combos
 
-You can combine these features for example to create a suffix that also deletes the last letter of the previous word. (In English, this can be useful to modify verbs where you need to drop the last -e. So to write the word "having" using chords, you can use a chord for "have" and then a chord for "ing" that would be expanded to `~{Backspace}ing` -- so it acts as a suffix which removes the last character.)
+You can combine these features for example to create a suffix that also deletes the last letter of the previous word. In English, this can be useful to modify verbs where you need to drop the last -e. So to write the word "having" using chords, you can use a chord for "have" and then a chord for "ing" that would be expanded to `~{Backspace}ing` -- so it acts as a suffix which removes the last character.
+
+See also [[Chained Chords|shortcuts#chained-chords]].
 
 ### Special control keys
 

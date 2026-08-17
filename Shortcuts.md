@@ -1,13 +1,13 @@
 A _shortcut_ is a general term that ZipChord uses for the way it makes your typing easier. The shortcuts come in two different flavors -- chords and shorthands -- but they share the same principles:
 
-Each _shortcut_ has a corresponding _expanded text_, and the pairs of shortcuts and expanded text are defined as _entries_ in a [[shortcut dictionaries]].
+Each _shortcut_ has associated _output text_, and the pairs of shortcuts and its resulting text are defined as _entries_ in a [[shortcut dictionaries]].
 
 Here's an example: 
 ```
 wo	without
 ```
 
-This is how we describe that the keys **W** and **O** (the "shortcut") should be replaced with the expanded text "without".
+This is how we describe that the keys **W** and **O** (the "shortcut") should be replaced with the text "without".
 
 Shortcuts can be added on the fly while you are typing using the built-in [[Assign Shortcuts|How-to-use-ZipChord#adding-new-shortcuts]] feature, or by editing the [[shortcut dictionaries]].
 
@@ -34,7 +34,7 @@ See [[chord dictionaries|shortcut-dictionaries#chord-dictionaries]] on how to de
 
 ## Shorthands
 
-A shorthand is a sequence of keys which gets replaced with its expanded text when the keys are typed in order. (The shorthand typing has to start after a space, punctuation, or Enter, and gets expanded&mdash;depending on [[the settings|main-window#detection]]&mdash;when another space or punctuation is typed).
+A shorthand is a sequence of keys which gets replaced with its output text when the keys are typed in order. (The shorthand typing has to start after a space, punctuation, or Enter, and gets expanded&mdash;depending on [[the settings|main-window#detection]]&mdash;when another space or punctuation is typed).
 
 Shorthands use regular typing instead of simultanous key presses. ZipChord comes with a dictionary of predefined shorthands based on a list of 5,000 most common English words.
 

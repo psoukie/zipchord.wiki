@@ -8,7 +8,7 @@ With ZipChord, you can type normally using individual keystrokes as usual and co
 
 In the example on the right, you see several features of ZipChord in action. (Note that the window at the top was added to illustrate which keys are being pressed, and is not part of ZipChords normal interface.)
 
-1. Two or more keys pressed at the same time form a [[chord|shortcuts#chords]]. ZipChord will replace the chord with its corresponding expanded text. You can see this in action in the words "can," "some," "of," and "most" here. 
+1. Two or more keys pressed at the same time form a [[chord|shortcuts#chords]]. ZipChord will replace the chord with its corresponding text. You can see this in action in the words "can," "some," "of," and "most" here. 
 2. Finally, [[shorthands|shortcuts#shorthands]] such as "qckl" and "frqntl" are typed normally and ZipChord uses a pre-defined dictionary to expand them.
 3. When you type out a word normally that could also be entered using a shortcut, ZipChord can show you a hint. (In this example, it appears in the on-screen display in green.) The frequency and appearance of hints can be customized on the [[Hints tab|Main Window#hints]].
 
@@ -26,10 +26,10 @@ To create a new shortcut, select the word or text you want to define a shortcut 
 
 This also lets you see any existing shortcuts for the selected text.
 
-To define the shortcut, type the individual keys (without Shift) into the Chord or Shorthand text box and click the corresponding **Save** button or press Enter. Your new shortcut will be ready to use straight away.
+To define the shortcut, type the individual keys (without Shift) into the Chord or Shorthand text box and click the corresponding **Add** button or press Enter. Your new shortcut will be ready to use straight away.
 
 > **Tips**
-> * You can open the Assign Shortcuts window without any text selected and fill out the expanded text yourself.
+> * You can open the Assign Shortcuts window without any text selected and fill out the text yourself.
 > * See [[Assign Shortcuts window]] for more details and additional tips about adding shortcuts.
 
 ## Summary

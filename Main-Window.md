@@ -33,7 +33,7 @@ Uncheck **Use chords** if you do not want chords to be detected when this profil
 
 The **Shorthand dictionary** section works like the chord dictionary section but controls [[shorthands|shortcuts#shorthands]]. Use **Open** to select a shorthand dictionary for the current profile, or **Edit** to open it in the default text editor. The Open dialog initially filters for `*.shorthands.txt` files; select **All files** to open a legacy dictionary. The dictionary is automatically reloaded when you save changes to the file.
 
-Uncheck **Use shorthands** to disable shorthand expansion while this profile is active.
+Uncheck **Use shorthands** to disable shorthand detection and replacement while this profile is active.
 
 > **Notes**
 > * See [[Shortcut dictionaries]] for more details about the format of chord and shorthand dictionary files and advanced features.
