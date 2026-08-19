@@ -58,25 +58,25 @@ A configuration using automatic layout switching follows the normal shared profi
 
 ZipChord includes built-in symbols for the printable numeric keypad keys. These symbols are predefined and are not changed by the keyboard mapping in this window.
 
-Use them directly in [[shortcut dictionaries]] when defining chords or shorthands with numeric keypad keys:
+Use them directly in [[shortcut dictionaries]] when defining chords or shorthands with numeric keypad keys. The Unicode code point is included only as a reference; in dictionaries you should use the symbol itself:
 
-| NumPad key | Symbol |
-|------------|--------|
-| 0          | ⓪      |
-| 1          | ①      |
-| 2          | ②      |
-| 3          | ③      |
-| 4          | ④      |
-| 5          | ⑤      |
-| 6          | ⑥      |
-| 7          | ⑦      |
-| 8          | ⑧      |
-| 9          | ⑨      |
-| +          | ⊕      |
-| -          | ⊖      |
-| *          | ⊗      |
-| /          | ⊘      |
-| .          | ⊙      |
+| NumPad key | Symbol | Unicode |
+|------------|--------|---------|
+| 0          | ⓪      | U+24EA  |
+| 1          | ①      | U+2460  |
+| 2          | ②      | U+2461  |
+| 3          | ③      | U+2462  |
+| 4          | ④      | U+2463  |
+| 5          | ⑤      | U+2464  |
+| 6          | ⑥      | U+2465  |
+| 7          | ⑦      | U+2466  |
+| 8          | ⑧      | U+2467  |
+| 9          | ⑨      | U+2468  |
+| +          | ⊕      | U+2295  |
+| -          | ⊖      | U+2296  |
+| *          | ⊗      | U+2297  |
+| /          | ⊘      | U+2298  |
+| .          | ⊙      | U+2299  |
 
 ### Read Next
 
