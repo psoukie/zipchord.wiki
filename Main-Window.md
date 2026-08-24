@@ -65,7 +65,9 @@ When the **Restrict chords while typing** option is on, the keyboard is restrict
 
 ### Delete mistyped chords
 
-The **Delete mistyped chords** option allows you to automatically remove unrecognized chords. If intended key presses are being deleted, either turn off this option or increase the threshold for the selected detection-mode.
+The **Delete mistyped chords** option allows you to automatically remove unrecognized chords. A chord that begins a defined [[chained chord|shortcuts#chained-chords]] is recognized and temporarily shown as an ellipsis (`…`) while ZipChord waits for the next part of the chain.
+
+If your typing sometimes results in intended key presses being deleted, either turn off this option or increase the threshold for the selected detection mode.
 
 ### Expand shorthands immediately
 

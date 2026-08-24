@@ -26,11 +26,17 @@ While it is possible to extend or build your [[chord dictionary|shortcut-diction
 
 ### Chained Chords
 
-<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-compound-chords.gif" width="408" alt="Dynamic chained chords animation" />
+<img align="right" src="/psoukie/zipchord/wiki/images/zipchord-chained-chords.gif" width="400" alt="Chained chords animation" />
 
-Chords can be 'chained' with other chords and key presses to produce different text based on the sequence. For example, typing `R` followed by a chord `D`+`F` could produces "recipient", or (as in the animation) a chord `T`+`K` followed by chord `;`+`G` first prints "take" and then changes it to "taking".
+Chords can be "chained" with other chords and single key presses to produce different text based on the sequence. As shown in the animation, the chord `T`+`K` can first produce "take" and then be replaced with "taking" when followed by the chord `;`+`G`. Individual keys `1` and `0` followed by the chord `M`+`N` can produce "October".
 
-See [[chord dictionaries|shortcut-dictionaries#chord-dictionaries]] on how to define the chained chords. The same space-separated definitions can be used in the [[Assign Shortcuts|assign-shortcuts-window#chained-chords]] window.
+When a chord is used in a chained chord but does not have its standalone output, ZipChord temporarily displays an ellipsis (`…`) to show that it is waiting for the next part of the chain. A valid continuation replaces the ellipsis with the completed output. Ordinary typing or punctuation cancels the pending chain and removes the ellipsis. You can also cancel it with Backspace.
+
+If the first chord has its own standalone output, ZipChord displays its output, but a following chord can still continue the chained shortcut and replace that output.
+
+A chained chord can consist of multiple parts—chords and individual key presses, but its last part must be a chord.
+
+See [[chord dictionaries|shortcut-dictionaries#chord-dictionaries]] for instructions on defining chained chords. Separate the parts with `|` (pipe) characters in either a dictionary or the [[Assign Shortcuts|assign-shortcuts-window#chained-chords]] window.
 
 ## Shorthands
 
